@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-10T15:02:02.846105+00:00",
+  "updated_at": "2026-12-11T16:07:15.314463+00:00",
   "source": "SkillBox (skillboxes.com)",
-  "total_events": 396,
+  "total_events": 386,
   "cities": {
     "mumbai": [
       {
@@ -56,6 +56,17 @@
         "price": "INR 2549 - 200000",
         "url": "https://www.skillboxes.com/events/khalid-live-in-mumbai-sbnvftfc",
         "category": "Music Concerts",
+        "city": "Mumbai",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "BIGGEST PRE-CHRISTMAS BASH 24th December 2026 | Rule34 Mumbai, Kandivali West",
+        "venue": null,
+        "date": "24 Dec 2026 - 24 Dec 2026",
+        "time": "08:30 PM",
+        "price": "INR 499",
+        "url": "https://www.skillboxes.com/events/biggest-pre-christmas-bash-24th-december-2026-rule34-mumbai-kandivali-west-sbovnszt",
+        "category": "Club Gigs - Music",
         "city": "Mumbai",
         "source": "skillboxes.com"
       },
@@ -143,17 +154,6 @@
         "time": "05:00 PM",
         "price": "INR 499",
         "url": "https://www.skillboxes.com/events/no-limits-tour-mumbai-sbezmxog",
-        "category": "Club Gigs - Music",
-        "city": "Mumbai",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Alley Tunes",
-        "venue": null,
-        "date": "10 Dec 2026 - 11 Dec 2026",
-        "time": "09:00 PM",
-        "price": "INR 499",
-        "url": "https://www.skillboxes.com/events/alley-tunes-sbbwntrb",
         "category": "Club Gigs - Music",
         "city": "Mumbai",
         "source": "skillboxes.com"
@@ -295,7 +295,7 @@
         "venue": null,
         "date": "10 Jan 2027 - 10 Jan 2027",
         "time": "08:00 PM",
-        "price": "INR 750 - 999",
+        "price": "INR 750 - 1200",
         "url": "https://www.skillboxes.com/events/aswekeepsearching-live-mumbai-sbgbtsks",
         "category": "Club Gigs - Music",
         "city": "Mumbai",
@@ -304,24 +304,35 @@
     ],
     "delhi": [
       {
-        "title": "Jeremy Zucker Live in Delhi NCR | Debut India Tour 2026",
+        "title": "Ranjit Barot Group || GOM 26",
         "venue": null,
-        "date": "18 December 2026",
-        "time": "06:00 PM",
-        "price": "INR 2499 - 3499",
-        "url": "https://www.skillboxes.com/events/jeremy-zucker-live-in-delhi-ncr-debut-india-tour-2026-sbkgldhg",
-        "category": "Open Air Concert",
+        "date": "23 Dec 2026 - 24 Dec 2026",
+        "time": "08:30 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/ranjit-barot-gom-26-sbqixwhn",
+        "category": "Music",
         "city": "Delhi",
         "source": "skillboxes.com"
       },
       {
-        "title": "Rainbow Lit Fest – Queer & Inclusive, 2027",
+        "title": "Thermal and a Quarter: The Messiah Tour – Live at The Piano Man || GOM 26",
         "venue": null,
-        "date": "06 Feb 2027 - 07 Feb 2027",
-        "time": "10:30 AM",
-        "price": "INR 250 - 2000",
-        "url": "https://www.skillboxes.com/events/rainbow-lit-fest-queer-inclusive-2027-sbnvgzlx",
-        "category": "Festivals",
+        "date": "13 Dec 2026 - 14 Dec 2026",
+        "time": "08:30 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/thermal-and-a-quarter-the-messiah-tour-live-at-the-piano-man-gom-26-sbqgsyzw",
+        "category": "Music",
+        "city": "Delhi",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Merry Till Moonrise",
+        "venue": null,
+        "date": "25 December 2026",
+        "time": "05:00 PM",
+        "price": "INR 1499 - 2999",
+        "url": "https://www.skillboxes.com/events/merry-till-moonrise-sbpnaxiz",
+        "category": "Club Gigs - Music",
         "city": "Delhi",
         "source": "skillboxes.com"
       },
@@ -344,17 +355,6 @@
         "price": "INR 349",
         "url": "https://www.skillboxes.com/events/shots-fired-delhi-sbnidprz",
         "category": "Club Gigs - Music",
-        "city": "Delhi",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Ode to Bruno Mars",
-        "venue": null,
-        "date": "10 Dec 2026 - 11 Dec 2026",
-        "time": "08:30 PM",
-        "price": "Free",
-        "url": "https://www.skillboxes.com/events/ode-to-bruno-mars-sbmqqlit",
-        "category": "Music",
         "city": "Delhi",
         "source": "skillboxes.com"
       },
@@ -469,17 +469,6 @@
         "source": "skillboxes.com"
       },
       {
-        "title": "Blueyard Music School Annual Recital",
-        "venue": null,
-        "date": "12 Dec 2026 - 13 Dec 2026",
-        "time": "12:00 PM",
-        "price": "Free",
-        "url": "https://www.skillboxes.com/events/blueyard-music-school-annual-recital-sbcskspp",
-        "category": "Music",
-        "city": "Delhi",
-        "source": "skillboxes.com"
-      },
-      {
         "title": "INDIE MEHFIL LIVE WITH MRINAL SIPPY AND UMMEED",
         "venue": null,
         "date": "20 Dec 2026 - 20 Dec 2026",
@@ -508,17 +497,6 @@
         "time": "10:00 PM",
         "price": "INR 699",
         "url": "https://www.skillboxes.com/events/blot-at-brown-cortile-by-dance-collective-sbbnueml",
-        "category": "Club Gigs - Music",
-        "city": "Delhi",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Dion Queens - A new Thursdays Techno affair",
-        "venue": null,
-        "date": "10 Dec 2026 - 10 Dec 2026",
-        "time": "10:00 PM",
-        "price": "Free",
-        "url": "https://www.skillboxes.com/events/dion-queens-a-new-thursdays-techno-affair-sbzyfdxa",
         "category": "Club Gigs - Music",
         "city": "Delhi",
         "source": "skillboxes.com"
@@ -581,17 +559,6 @@
       {
         "title": "Jozéfinn' Austral View || GOM 26",
         "venue": null,
-        "date": "10 Dec 2026 - 11 Dec 2026",
-        "time": "08:30 PM",
-        "price": "Free",
-        "url": "https://www.skillboxes.com/events/jozefinn-austral-view-gom-26-sbdocvpc",
-        "category": "Music",
-        "city": "Delhi",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Jozéfinn' Austral View || GOM 26",
-        "venue": null,
         "date": "11 Dec 2026 - 12 Dec 2026",
         "time": "08:30 PM",
         "price": "Free",
@@ -634,7 +601,7 @@
         "source": "skillboxes.com"
       },
       {
-        "title": "India Music Collective presents Mehfil-e-Sukoon",
+        "title": "Mehfil - E - Sukoon",
         "venue": null,
         "date": "20 Dec 2026 - 20 Dec 2026",
         "time": "06:30 PM",
@@ -651,6 +618,17 @@
         "time": "08:00 PM",
         "price": "Free",
         "url": "https://www.skillboxes.com/events/ndcr-presents-signal-sbhzxmfs",
+        "category": "Club Gigs - Music",
+        "city": "Delhi",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "harmeeet LIVE - DELHI TAKEOVER",
+        "venue": null,
+        "date": "11 Dec 2026 - 11 Dec 2026",
+        "time": "08:00 PM",
+        "price": "INR 499 - 1999",
+        "url": "https://www.skillboxes.com/events/harmeeet-live-delhi-takeover-sbgmnixy",
         "category": "Club Gigs - Music",
         "city": "Delhi",
         "source": "skillboxes.com"
@@ -768,6 +746,17 @@
         "source": "skillboxes.com"
       },
       {
+        "title": "Grassroots Wednesdays : Nyima Vol. 2 Showcase ft Nandini Jiva + Mirael Lia + Chaitra Kalakrishnan + Shruthy Parthasarathy",
+        "venue": null,
+        "date": "13 January 2027",
+        "time": "09:00 PM",
+        "price": "INR 499",
+        "url": "https://www.skillboxes.com/events/grassroots-wednesdays-femme-music-showcase-sbplszps",
+        "category": "Live Music Event",
+        "city": "Bengaluru",
+        "source": "skillboxes.com"
+      },
+      {
         "title": "J&B Jukebox featuring BLUE",
         "venue": null,
         "date": "11 December 2026",
@@ -819,6 +808,61 @@
         "price": "INR 2549 - 200000",
         "url": "https://www.skillboxes.com/events/khalid-live-in-bengaluru-sbntavxl",
         "category": "Music Concerts",
+        "city": "Bengaluru",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "CrossOver After Hours ft. Almost Human",
+        "venue": null,
+        "date": "18 Dec 2026 - 18 Dec 2026",
+        "time": "07:00 AM",
+        "price": "INR 499",
+        "url": "https://www.skillboxes.com/events/crossover-after-hours-ft-almost-human-sbreuvgb",
+        "category": "Music Festivals",
+        "city": "Bengaluru",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "REMEMBERING THE REV: AN AVENGED SEVENFOLD TRIBUTE",
+        "venue": null,
+        "date": "27 Dec 2026 - 27 Dec 2026",
+        "time": "06:30 PM",
+        "price": "INR 499",
+        "url": "https://www.skillboxes.com/events/remembering-the-rev-an-avenged-sevenfold-tribute-sbqwbgbl",
+        "category": "Club Gigs - Music",
+        "city": "Bengaluru",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Jashn E Rooh Sufi Night - BOHO Marathahalli",
+        "venue": null,
+        "date": "19 Dec 2026 - 19 Dec 2026",
+        "time": "08:00 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/jashn-e-rooh-sufi-night-boho-marathahalli-sbqrrlmd",
+        "category": "Live Music Event",
+        "city": "Bengaluru",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Jashn E Rooh Sufi Night - BOHO Sarjapura",
+        "venue": null,
+        "date": "19 Dec 2026 - 19 Dec 2026",
+        "time": "08:00 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/jashn-e-rooh-sufi-night-boho-sarjapura-sbqpmoem",
+        "category": "Live Music Event",
+        "city": "Bengaluru",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Jashn E Rooh Sufi Night - BOHO Hebbal",
+        "venue": null,
+        "date": "18 Dec 2026 - 18 Dec 2026",
+        "time": "08:00 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/jashn-e-rooh-sufi-night-boho-hebbal-sbqnhqwv",
+        "category": "Music Event",
         "city": "Bengaluru",
         "source": "skillboxes.com"
       },
@@ -964,83 +1008,6 @@
         "category": "Music Concerts",
         "city": "Bengaluru",
         "source": "skillboxes.com"
-      },
-      {
-        "title": "SoMAD Y2K - Early 2000s Throwback Party FT. Shiva Manvi, Ritz & Sinister",
-        "venue": null,
-        "date": "26 Dec 2026 - 26 Dec 2026",
-        "time": "08:00 PM",
-        "price": "INR 1999",
-        "url": "https://www.skillboxes.com/events/somad-y2k-early-2000s-throwback-party-ft-shiva-manvi-ritz-sinister-sbeoolbz",
-        "category": "Club Gigs - Music",
-        "city": "Bengaluru",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Guy Velvet Live at 2 Pints",
-        "venue": null,
-        "date": "12 Dec 2026 - 12 Dec 2026",
-        "time": "07:00 PM",
-        "price": "INR 399",
-        "url": "https://www.skillboxes.com/events/guy-velvet-live-at-2-pints-sbdhszre",
-        "category": "Music Concerts",
-        "city": "Bengaluru",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "sLick! Presents Marsh @ DND Bangalore",
-        "venue": null,
-        "date": "19 Dec 2026 - 19 Dec 2026",
-        "time": "08:00 PM",
-        "price": "INR 1499",
-        "url": "https://www.skillboxes.com/events/slick-presents-marsh-dnd-bangalore-sbbsdzbt",
-        "category": "Music Concerts",
-        "city": "Bengaluru",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Nürv x SOCIAL: Frat House - American Pie",
-        "venue": null,
-        "date": "11 Dec 2026 - 11 Dec 2026",
-        "time": "07:00 PM",
-        "price": "INR 2000",
-        "url": "https://www.skillboxes.com/events/nurv-x-social-frat-house-american-pie-sbblpheu",
-        "category": "Club Gigs - Music",
-        "city": "Bengaluru",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Jazz Weekender: Discover Jazz Over a Weekend",
-        "venue": null,
-        "date": "12 Dec 2026 - 13 Dec 2026",
-        "time": "11:00 AM",
-        "price": "Free",
-        "url": "https://www.skillboxes.com/events/jazz-weekender-discover-jazz-over-a-weekend-sbajdqjh",
-        "category": "Culture and Music",
-        "city": "Bengaluru",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Goodbye '26 | DJ Johney plays NYE at HOD CLUB",
-        "venue": null,
-        "date": "31 Dec 2026 - 01 Jan 2027",
-        "time": "08:00 PM",
-        "price": "Free",
-        "url": "https://www.skillboxes.com/events/goodbye-26-dj-johney-plays-nye-at-hod-club-sbytoptw",
-        "category": "Club Gigs - Music",
-        "city": "Bengaluru",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Mode Off | Barot plays live at HOD CLUB",
-        "venue": null,
-        "date": "30 Dec 2026 - 31 Dec 2026",
-        "time": "08:00 PM",
-        "price": "Free",
-        "url": "https://www.skillboxes.com/events/mode-off-barot-plays-live-at-hod-club-sbyrjsmf",
-        "category": "Club Gigs - Music",
-        "city": "Bengaluru",
-        "source": "skillboxes.com"
       }
     ],
     "hyderabad": [
@@ -1060,7 +1027,7 @@
         "venue": null,
         "date": "31 December 2026",
         "time": "08:00 PM",
-        "price": "INR 2999 - 5499",
+        "price": "INR 2999 - 45000",
         "url": "https://www.skillboxes.com/events/kingdome-nye-royale-2027-sbknyazk",
         "category": "Music Concerts",
         "city": "Hyderabad",
@@ -1107,17 +1074,6 @@
         "price": "INR 499",
         "url": "https://www.skillboxes.com/events/the-inner-circle-hyd-sbdazlve",
         "category": "Music Event",
-        "city": "Hyderabad",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Global Guitar Gita 2026 || Hyderabad",
-        "venue": null,
-        "date": "10 December 2026",
-        "time": "08:00 PM",
-        "price": "INR 2359",
-        "url": "https://www.skillboxes.com/events/global-guitar-gita-2026-sbvzefcg",
-        "category": "Music Concerts",
         "city": "Hyderabad",
         "source": "skillboxes.com"
       },
@@ -1265,6 +1221,17 @@
         "source": "skillboxes.com"
       },
       {
+        "title": "Grassroots Wednesdays : Nyima Vol. 2 Showcase ft Nandini Jiva + Mirael Lia + Chaitra Kalakrishnan + Shruthy Parthasarathy",
+        "venue": null,
+        "date": "13 January 2027",
+        "time": "09:00 PM",
+        "price": "INR 499",
+        "url": "https://www.skillboxes.com/events/grassroots-wednesdays-femme-music-showcase-sbplszps",
+        "category": "Live Music Event",
+        "city": "Hyderabad",
+        "source": "skillboxes.com"
+      },
+      {
         "title": "J&B Jukebox featuring BLUE",
         "venue": null,
         "date": "11 December 2026",
@@ -1320,6 +1287,61 @@
         "source": "skillboxes.com"
       },
       {
+        "title": "CrossOver After Hours ft. Almost Human",
+        "venue": null,
+        "date": "18 Dec 2026 - 18 Dec 2026",
+        "time": "07:00 AM",
+        "price": "INR 499",
+        "url": "https://www.skillboxes.com/events/crossover-after-hours-ft-almost-human-sbreuvgb",
+        "category": "Music Festivals",
+        "city": "Hyderabad",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "REMEMBERING THE REV: AN AVENGED SEVENFOLD TRIBUTE",
+        "venue": null,
+        "date": "27 Dec 2026 - 27 Dec 2026",
+        "time": "06:30 PM",
+        "price": "INR 499",
+        "url": "https://www.skillboxes.com/events/remembering-the-rev-an-avenged-sevenfold-tribute-sbqwbgbl",
+        "category": "Club Gigs - Music",
+        "city": "Hyderabad",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Jashn E Rooh Sufi Night - BOHO Marathahalli",
+        "venue": null,
+        "date": "19 Dec 2026 - 19 Dec 2026",
+        "time": "08:00 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/jashn-e-rooh-sufi-night-boho-marathahalli-sbqrrlmd",
+        "category": "Live Music Event",
+        "city": "Hyderabad",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Jashn E Rooh Sufi Night - BOHO Sarjapura",
+        "venue": null,
+        "date": "19 Dec 2026 - 19 Dec 2026",
+        "time": "08:00 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/jashn-e-rooh-sufi-night-boho-sarjapura-sbqpmoem",
+        "category": "Live Music Event",
+        "city": "Hyderabad",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Jashn E Rooh Sufi Night - BOHO Hebbal",
+        "venue": null,
+        "date": "18 Dec 2026 - 18 Dec 2026",
+        "time": "08:00 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/jashn-e-rooh-sufi-night-boho-hebbal-sbqnhqwv",
+        "category": "Music Event",
+        "city": "Hyderabad",
+        "source": "skillboxes.com"
+      },
+      {
         "title": "Christmas Bender 2026 | THE Xmas Pool Party FT Annabel, NAT4SHA & More",
         "venue": null,
         "date": "20 Dec 2026 - 20 Dec 2026",
@@ -1327,116 +1349,6 @@
         "price": "INR 399 - 1999",
         "url": "https://www.skillboxes.com/events/christmas-bender-2026-the-xmas-pool-party-ft-annabel-nat4sha-more-sbnfyski",
         "category": "Club Gigs - Music",
-        "city": "Hyderabad",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "SoMAD LAB Ft. DJ Q [Uk], Apcn & More",
-        "venue": null,
-        "date": "08 Jan 2027 - 08 Jan 2027",
-        "time": "08:00 PM",
-        "price": "INR 299 - 499",
-        "url": "https://www.skillboxes.com/events/somad-lab-ft-dj-q-uk-apcn-more-sbmfrywm",
-        "category": "Club Gigs Music",
-        "city": "Hyderabad",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "House of Hearts | KRNxANYA",
-        "venue": null,
-        "date": "12 Dec 2026 - 13 Dec 2026",
-        "time": "09:00 PM",
-        "price": "Free",
-        "url": "https://www.skillboxes.com/events/house-of-hearts-krnxanya-sblqjrux",
-        "category": "Club Gigs - Music",
-        "city": "Hyderabad",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Tajdeed-E-Naghmaat - Live Sufi, Qawalli and Ghazal Music",
-        "venue": null,
-        "date": "19 Dec 2026 - 19 Dec 2026",
-        "time": "08:00 PM",
-        "price": "INR 399",
-        "url": "https://www.skillboxes.com/events/tajdeed-e-naghmaat-live-sufi-qawalli-and-ghazal-music-sbjyptxv",
-        "category": "Music Concerts",
-        "city": "Hyderabad",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "NO LIMITS TOUR || Bangalore",
-        "venue": null,
-        "date": "24 Jan 2027 - 24 Jan 2027",
-        "time": "07:00 PM",
-        "price": "INR 299",
-        "url": "https://www.skillboxes.com/events/no-limits-tour-bangalore-sbjpwetf",
-        "category": "Club Gigs - Music",
-        "city": "Hyderabad",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Freak Opera ft. Lydo(US), Rishi Sippy + Oh GOG! #IndiranagarSocial",
-        "venue": null,
-        "date": "18 Dec 2026 - 18 Dec 2026",
-        "time": "07:00 PM",
-        "price": "INR 499 - 699",
-        "url": "https://www.skillboxes.com/events/freak-opera-ft-lydo-us-rishi-sippy-oh-gog-indiranagarsocial-sbjanxrq",
-        "category": "Club Gigs - Music",
-        "city": "Hyderabad",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Elsewhere: The Legend – KK Tribute - BENGALURU (Candlelight Concert)",
-        "venue": null,
-        "date": "06 Feb 2027 - 06 Feb 2027",
-        "time": "06:00 PM",
-        "price": "INR 799",
-        "url": "https://www.skillboxes.com/events/elsewhere-the-legend-kk-tribute-bengaluru-candlelight-concert-sbitzfur",
-        "category": "Music Concerts",
-        "city": "Hyderabad",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Elsewhere: The Legend – KK Tribute - BENGALURU (Candlelight Concert)",
-        "venue": null,
-        "date": "05 Feb 2027 - 05 Feb 2027",
-        "time": "06:00 PM",
-        "price": "INR 799",
-        "url": "https://www.skillboxes.com/events/elsewhere-the-legend-kk-tribute-bengaluru-candlelight-concert-sbiruina",
-        "category": "Music Concerts",
-        "city": "Hyderabad",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "The Vijay Antony After Party | 2 Pints Brewing",
-        "venue": null,
-        "date": "19 Dec 2026 - 19 Dec 2026",
-        "time": "08:00 PM",
-        "price": "Free",
-        "url": "https://www.skillboxes.com/events/the-vijay-antony-after-party-2-pints-brewing-sbinknxs",
-        "category": "Music Event",
-        "city": "Hyderabad",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Elsewhere: The Legend – Kishore Kumar Tribute - BENGALURU (Candlelight Concert)",
-        "venue": null,
-        "date": "06 Feb 2027 - 06 Feb 2027",
-        "time": "09:00 PM",
-        "price": "INR 899",
-        "url": "https://www.skillboxes.com/events/elsewhere-the-legend-kishore-kumar-tribute-bengaluru-candlelight-concert-sbhvxjom",
-        "category": "Music Concerts",
-        "city": "Hyderabad",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Elsewhere: The Legend – Kishore Kumar Tribute - BENGALURU (Candlelight Concert)",
-        "venue": null,
-        "date": "05 Feb 2027 - 05 Feb 2027",
-        "time": "09:00 PM",
-        "price": "INR 899",
-        "url": "https://www.skillboxes.com/events/elsewhere-the-legend-kishore-kumar-tribute-bengaluru-candlelight-concert-sbhtsmgv",
-        "category": "Music Concerts",
         "city": "Hyderabad",
         "source": "skillboxes.com"
       }
@@ -1564,6 +1476,17 @@
         "source": "skillboxes.com"
       },
       {
+        "title": "Grassroots Wednesdays : Nyima Vol. 2 Showcase ft Nandini Jiva + Mirael Lia + Chaitra Kalakrishnan + Shruthy Parthasarathy",
+        "venue": null,
+        "date": "13 January 2027",
+        "time": "09:00 PM",
+        "price": "INR 499",
+        "url": "https://www.skillboxes.com/events/grassroots-wednesdays-femme-music-showcase-sbplszps",
+        "category": "Live Music Event",
+        "city": "Chennai",
+        "source": "skillboxes.com"
+      },
+      {
         "title": "J&B Jukebox featuring BLUE",
         "venue": null,
         "date": "11 December 2026",
@@ -1615,6 +1538,61 @@
         "price": "INR 2549 - 200000",
         "url": "https://www.skillboxes.com/events/khalid-live-in-bengaluru-sbntavxl",
         "category": "Music Concerts",
+        "city": "Chennai",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "CrossOver After Hours ft. Almost Human",
+        "venue": null,
+        "date": "18 Dec 2026 - 18 Dec 2026",
+        "time": "07:00 AM",
+        "price": "INR 499",
+        "url": "https://www.skillboxes.com/events/crossover-after-hours-ft-almost-human-sbreuvgb",
+        "category": "Music Festivals",
+        "city": "Chennai",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "REMEMBERING THE REV: AN AVENGED SEVENFOLD TRIBUTE",
+        "venue": null,
+        "date": "27 Dec 2026 - 27 Dec 2026",
+        "time": "06:30 PM",
+        "price": "INR 499",
+        "url": "https://www.skillboxes.com/events/remembering-the-rev-an-avenged-sevenfold-tribute-sbqwbgbl",
+        "category": "Club Gigs - Music",
+        "city": "Chennai",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Jashn E Rooh Sufi Night - BOHO Marathahalli",
+        "venue": null,
+        "date": "19 Dec 2026 - 19 Dec 2026",
+        "time": "08:00 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/jashn-e-rooh-sufi-night-boho-marathahalli-sbqrrlmd",
+        "category": "Live Music Event",
+        "city": "Chennai",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Jashn E Rooh Sufi Night - BOHO Sarjapura",
+        "venue": null,
+        "date": "19 Dec 2026 - 19 Dec 2026",
+        "time": "08:00 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/jashn-e-rooh-sufi-night-boho-sarjapura-sbqpmoem",
+        "category": "Live Music Event",
+        "city": "Chennai",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Jashn E Rooh Sufi Night - BOHO Hebbal",
+        "venue": null,
+        "date": "18 Dec 2026 - 18 Dec 2026",
+        "time": "08:00 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/jashn-e-rooh-sufi-night-boho-hebbal-sbqnhqwv",
+        "category": "Music Event",
         "city": "Chennai",
         "source": "skillboxes.com"
       },
@@ -1760,72 +1738,6 @@
         "category": "Music Concerts",
         "city": "Chennai",
         "source": "skillboxes.com"
-      },
-      {
-        "title": "SoMAD Y2K - Early 2000s Throwback Party FT. Shiva Manvi, Ritz & Sinister",
-        "venue": null,
-        "date": "26 Dec 2026 - 26 Dec 2026",
-        "time": "08:00 PM",
-        "price": "INR 1999",
-        "url": "https://www.skillboxes.com/events/somad-y2k-early-2000s-throwback-party-ft-shiva-manvi-ritz-sinister-sbeoolbz",
-        "category": "Club Gigs - Music",
-        "city": "Chennai",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Guy Velvet Live at 2 Pints",
-        "venue": null,
-        "date": "12 Dec 2026 - 12 Dec 2026",
-        "time": "07:00 PM",
-        "price": "INR 399",
-        "url": "https://www.skillboxes.com/events/guy-velvet-live-at-2-pints-sbdhszre",
-        "category": "Music Concerts",
-        "city": "Chennai",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "sLick! Presents Marsh @ DND Bangalore",
-        "venue": null,
-        "date": "19 Dec 2026 - 19 Dec 2026",
-        "time": "08:00 PM",
-        "price": "INR 1499",
-        "url": "https://www.skillboxes.com/events/slick-presents-marsh-dnd-bangalore-sbbsdzbt",
-        "category": "Music Concerts",
-        "city": "Chennai",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Nürv x SOCIAL: Frat House - American Pie",
-        "venue": null,
-        "date": "11 Dec 2026 - 11 Dec 2026",
-        "time": "07:00 PM",
-        "price": "INR 2000",
-        "url": "https://www.skillboxes.com/events/nurv-x-social-frat-house-american-pie-sbblpheu",
-        "category": "Club Gigs - Music",
-        "city": "Chennai",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Jazz Weekender: Discover Jazz Over a Weekend",
-        "venue": null,
-        "date": "12 Dec 2026 - 13 Dec 2026",
-        "time": "11:00 AM",
-        "price": "Free",
-        "url": "https://www.skillboxes.com/events/jazz-weekender-discover-jazz-over-a-weekend-sbajdqjh",
-        "category": "Culture and Music",
-        "city": "Chennai",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Goodbye '26 | DJ Johney plays NYE at HOD CLUB",
-        "venue": null,
-        "date": "31 Dec 2026 - 01 Jan 2027",
-        "time": "08:00 PM",
-        "price": "Free",
-        "url": "https://www.skillboxes.com/events/goodbye-26-dj-johney-plays-nye-at-hod-club-sbytoptw",
-        "category": "Club Gigs - Music",
-        "city": "Chennai",
-        "source": "skillboxes.com"
       }
     ],
     "kolkata": [
@@ -1845,9 +1757,20 @@
         "venue": null,
         "date": "20 Dec 2026 - 20 Dec 2026",
         "time": "03:00 PM",
-        "price": "INR 2499 - 250000",
+        "price": "INR 3300 - 250000",
         "url": "https://www.skillboxes.com/events/curated-waves-sbdxjska",
         "category": "Music Festivals",
+        "city": "Kolkata",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "SOCIAL Unplugged  Sunday live -ft THE ROCKSTAR LIVE | PARKSTREET SOCIAL",
+        "venue": null,
+        "date": "13 Dec 2026 - 13 Dec 2026",
+        "time": "01:00 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/social-unplugged-sunday-live-ft-the-rockstar-live-parkstreet-social-sbrljnda",
+        "category": "Club Gigs - Music",
         "city": "Kolkata",
         "source": "skillboxes.com"
       },
@@ -2138,6 +2061,17 @@
         "source": "skillboxes.com"
       },
       {
+        "title": "EDEN OF SOUNDS – INTO THE NEW DAWN Festival Pre Party",
+        "venue": null,
+        "date": "18 Dec 2026 - 18 Dec 2026",
+        "time": "08:00 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/eden-of-sounds-into-the-new-dawn-festival-pre-party-sbprkryh",
+        "category": "Club Gigs - Music",
+        "city": "Kolkata",
+        "source": "skillboxes.com"
+      },
+      {
         "title": "CHAAR DIWARI – LIVE IN LUCKNOW",
         "venue": null,
         "date": "27 December 2026",
@@ -2188,28 +2122,6 @@
         "time": "10:00 PM",
         "price": "INR 999 - 3999",
         "url": "https://www.skillboxes.com/events/room-xo-presents-novak-sbxijjtt",
-        "category": "Club Gigs - Music",
-        "city": "Kolkata",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Room xo Presents Afters ft. ALMOST HUMAN, AATMA & N1RVAAN",
-        "venue": null,
-        "date": "13 Dec 2026 - 14 Dec 2026",
-        "time": "10:00 PM",
-        "price": "INR 999 - 1499",
-        "url": "https://www.skillboxes.com/events/room-xo-presents-afters-ft-almost-human-aatma-n1rvaan-sbfxjxvk",
-        "category": "Club Gigs - Music",
-        "city": "Kolkata",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "AFRO YOKI TOUR - Mumbai",
-        "venue": null,
-        "date": "22 Dec 2026 - 22 Dec 2026",
-        "time": "08:00 PM",
-        "price": "INR 799 - 2999",
-        "url": "https://www.skillboxes.com/events/afro-yoki-tour-mumbai-sbehuxfz",
         "category": "Club Gigs - Music",
         "city": "Kolkata",
         "source": "skillboxes.com"
@@ -2393,6 +2305,17 @@
         "source": "skillboxes.com"
       },
       {
+        "title": "BIGGEST PRE-CHRISTMAS BASH 24th December 2026 | Rule34 Mumbai, Kandivali West",
+        "venue": null,
+        "date": "24 Dec 2026 - 24 Dec 2026",
+        "time": "08:30 PM",
+        "price": "INR 499",
+        "url": "https://www.skillboxes.com/events/biggest-pre-christmas-bash-24th-december-2026-rule34-mumbai-kandivali-west-sbovnszt",
+        "category": "Club Gigs - Music",
+        "city": "Pune",
+        "source": "skillboxes.com"
+      },
+      {
         "title": "The Afters with LP Giobbi",
         "venue": null,
         "date": "18 Dec 2026 - 18 Dec 2026",
@@ -2481,17 +2404,6 @@
         "source": "skillboxes.com"
       },
       {
-        "title": "Alley Tunes",
-        "venue": null,
-        "date": "10 Dec 2026 - 11 Dec 2026",
-        "time": "09:00 PM",
-        "price": "INR 499",
-        "url": "https://www.skillboxes.com/events/alley-tunes-sbbwntrb",
-        "category": "Club Gigs - Music",
-        "city": "Pune",
-        "source": "skillboxes.com"
-      },
-      {
         "title": "Intense Presents Phase Fatale",
         "venue": null,
         "date": "20 Dec 2026 - 20 Dec 2026",
@@ -2531,7 +2443,7 @@
         "venue": null,
         "date": "12 Dec 2026 - 12 Dec 2026",
         "time": "09:00 PM",
-        "price": "INR 599",
+        "price": "INR 599 - 799",
         "url": "https://www.skillboxes.com/events/dialect-by-asian-dance-foundation-sbvuksow",
         "category": "Club Gigs - Music",
         "city": "Goa",
@@ -2544,6 +2456,17 @@
         "time": "08:00 PM",
         "price": "INR 499",
         "url": "https://www.skillboxes.com/events/thirty-seven-adrift-in-india-goa-sbgunogk",
+        "category": "Club Gigs - Music",
+        "city": "Goa",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "ANAM CARA FESTIVAL 2026",
+        "venue": null,
+        "date": "24 Dec 2026 - 26 Dec 2026",
+        "time": "07:00 AM",
+        "price": "INR 5000 - 12500",
+        "url": "https://www.skillboxes.com/events/anam-cara-festival-2026-sboikjfv",
         "category": "Club Gigs - Music",
         "city": "Goa",
         "source": "skillboxes.com"
@@ -2577,17 +2500,6 @@
         "time": "08:00 PM",
         "price": "INR 1000",
         "url": "https://www.skillboxes.com/events/x-moon-gathering-super-full-moon-edition-sbjwkwqe",
-        "category": "Club Gigs - Music",
-        "city": "Goa",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "IMPRINT 7.0",
-        "venue": null,
-        "date": "10 Dec 2026 - 10 Dec 2026",
-        "time": "09:00 PM",
-        "price": "INR 800",
-        "url": "https://www.skillboxes.com/events/imprint-7-0-sbjhcpop",
         "category": "Club Gigs - Music",
         "city": "Goa",
         "source": "skillboxes.com"
@@ -2654,17 +2566,6 @@
         "time": "08:00 PM",
         "price": "INR 1000",
         "url": "https://www.skillboxes.com/events/harmonic-decibels-17-0-sbwfxsyg",
-        "category": "Club Gigs - Music",
-        "city": "Goa",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Goa Trance Diaries 16.0",
-        "venue": null,
-        "date": "10 Dec 2026 - 11 Dec 2026",
-        "time": "09:00 PM",
-        "price": "INR 599",
-        "url": "https://www.skillboxes.com/events/goa-trance-diaries-16-0-sbwdsvqp",
         "category": "Club Gigs - Music",
         "city": "Goa",
         "source": "skillboxes.com"
@@ -3094,9 +2995,31 @@
         "venue": null,
         "date": "25 Dec 2026 - 25 Dec 2026",
         "time": "03:00 AM",
-        "price": "INR 1199 - 5599",
+        "price": "INR 699 - 5599",
         "url": "https://www.skillboxes.com/events/verdict-sbaylxkw",
         "category": "Festivals",
+        "city": "Chandigarh",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "RAVERX : NEW YEAR PARTY 2026-27",
+        "venue": null,
+        "date": "31 Dec 2026 - 31 Dec 2026",
+        "time": "06:00 PM",
+        "price": "INR 1179 - 8845",
+        "url": "https://www.skillboxes.com/events/raverx-new-year-party-2026-27-sbozxnpb",
+        "category": "New Year 2027",
+        "city": "Chandigarh",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Eden of Sounds Pre Party | Christmas",
+        "venue": null,
+        "date": "25 Dec 2026 - 26 Dec 2026",
+        "time": "09:00 PM",
+        "price": "INR 2000 - 4000",
+        "url": "https://www.skillboxes.com/events/eden-of-sounds-pre-party-christmas-sbogflye",
+        "category": "Club Gigs - Music",
         "city": "Chandigarh",
         "source": "skillboxes.com"
       },
@@ -3174,6 +3097,28 @@
         "price": "INR 8500",
         "url": "https://www.skillboxes.com/events/ek-shaam-vamsagata-sbzkscfa",
         "category": "Live Music Event",
+        "city": "Chandigarh",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Jeremy Zucker Live in Delhi NCR | Debut India Tour 2026",
+        "venue": null,
+        "date": "18 December 2026",
+        "time": "06:00 PM",
+        "price": "INR 2499 - 3499",
+        "url": "https://www.skillboxes.com/events/jeremy-zucker-live-in-delhi-ncr-debut-india-tour-2026-sbkgldhg",
+        "category": "Open Air Concert",
+        "city": "Chandigarh",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "LITJAM Delhi: Year End Special Live Music Jam",
+        "venue": null,
+        "date": "27 Dec 2026 - 27 Dec 2026",
+        "time": "05:00 PM",
+        "price": "INR 349",
+        "url": "https://www.skillboxes.com/events/litjam-delhi-year-end-special-live-music-jam-sbpxzjvg",
+        "category": "Music Festivals",
         "city": "Chandigarh",
         "source": "skillboxes.com"
       },
@@ -3273,61 +3218,6 @@
         "price": "Free",
         "url": "https://www.skillboxes.com/events/on-the-run-2-sbvwzhup",
         "category": "Dance & Music",
-        "city": "Chandigarh",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Bad Bard Presents : My Own Christmas (Shovel it)",
-        "venue": null,
-        "date": "26 Dec 2026 - 26 Dec 2026",
-        "time": "07:00 PM",
-        "price": "INR 299 - 499",
-        "url": "https://www.skillboxes.com/events/bad-bard-presents-my-own-christmas-shovel-it-sbixzilx",
-        "category": "Music Concerts",
-        "city": "Chandigarh",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "UNFRAMED 0.11",
-        "venue": null,
-        "date": "03 Jan 2027 - 03 Jan 2027",
-        "time": "06:00 PM",
-        "price": "INR 499",
-        "url": "https://www.skillboxes.com/events/unframed-0-11-sbmyqqrf",
-        "category": "Music Concerts",
-        "city": "Chandigarh",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Jeremy Zucker Live in Delhi NCR | Debut India Tour 2026",
-        "venue": null,
-        "date": "18 December 2026",
-        "time": "06:00 PM",
-        "price": "INR 2499 - 3499",
-        "url": "https://www.skillboxes.com/events/jeremy-zucker-live-in-delhi-ncr-debut-india-tour-2026-sbkgldhg",
-        "category": "Open Air Concert",
-        "city": "Chandigarh",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Rainbow Lit Fest – Queer & Inclusive, 2027",
-        "venue": null,
-        "date": "06 Feb 2027 - 07 Feb 2027",
-        "time": "10:30 AM",
-        "price": "INR 250 - 2000",
-        "url": "https://www.skillboxes.com/events/rainbow-lit-fest-queer-inclusive-2027-sbnvgzlx",
-        "category": "Festivals",
-        "city": "Chandigarh",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "DANZA AIRE LIBRE Featuring AMOUR PROPRE + MORE TBA",
-        "venue": null,
-        "date": "19 Dec 2026 - 19 Dec 2026",
-        "time": "08:00 PM",
-        "price": "INR 1199",
-        "url": "https://www.skillboxes.com/events/danza-aire-libre-featuring-amour-propre-more-tba-sbntcceg",
-        "category": "Club Gigs - Music",
         "city": "Chandigarh",
         "source": "skillboxes.com"
       }
@@ -3433,6 +3323,17 @@
         "source": "skillboxes.com"
       },
       {
+        "title": "BIGGEST PRE-CHRISTMAS BASH 24th December 2026 | Rule34 Mumbai, Kandivali West",
+        "venue": null,
+        "date": "24 Dec 2026 - 24 Dec 2026",
+        "time": "08:30 PM",
+        "price": "INR 499",
+        "url": "https://www.skillboxes.com/events/biggest-pre-christmas-bash-24th-december-2026-rule34-mumbai-kandivali-west-sbovnszt",
+        "category": "Club Gigs - Music",
+        "city": "Ahmedabad",
+        "source": "skillboxes.com"
+      },
+      {
         "title": "The Afters with LP Giobbi",
         "venue": null,
         "date": "18 Dec 2026 - 18 Dec 2026",
@@ -3516,17 +3417,6 @@
         "time": "05:00 PM",
         "price": "INR 499",
         "url": "https://www.skillboxes.com/events/no-limits-tour-mumbai-sbezmxog",
-        "category": "Club Gigs - Music",
-        "city": "Ahmedabad",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Alley Tunes",
-        "venue": null,
-        "date": "10 Dec 2026 - 11 Dec 2026",
-        "time": "09:00 PM",
-        "price": "INR 499",
-        "url": "https://www.skillboxes.com/events/alley-tunes-sbbwntrb",
         "category": "Club Gigs - Music",
         "city": "Ahmedabad",
         "source": "skillboxes.com"
@@ -3692,7 +3582,7 @@
         "venue": null,
         "date": "12 Dec 2026 - 12 Dec 2026",
         "time": "06:00 PM",
-        "price": "INR 499 - 1299",
+        "price": "INR 499 - 1799",
         "url": "https://www.skillboxes.com/events/skotoma-sbvuzglz",
         "category": "Club Gigs - Music",
         "city": "Jaipur",
@@ -3794,6 +3684,17 @@
         "price": "INR 2549 - 200000",
         "url": "https://www.skillboxes.com/events/khalid-live-in-delhi-ncr-sbnorbid",
         "category": "Music Concerts",
+        "city": "Jaipur",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Sufi night",
+        "venue": null,
+        "date": "19 Dec 2026 - 19 Dec 2026",
+        "time": "07:00 AM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/sufi-night-sbpgmfma",
+        "category": "Live Event",
         "city": "Jaipur",
         "source": "skillboxes.com"
       },
@@ -3919,24 +3820,35 @@
         "source": "skillboxes.com"
       },
       {
-        "title": "Jeremy Zucker Live in Delhi NCR | Debut India Tour 2026",
+        "title": "Ranjit Barot Group || GOM 26",
         "venue": null,
-        "date": "18 December 2026",
-        "time": "06:00 PM",
-        "price": "INR 2499 - 3499",
-        "url": "https://www.skillboxes.com/events/jeremy-zucker-live-in-delhi-ncr-debut-india-tour-2026-sbkgldhg",
-        "category": "Open Air Concert",
+        "date": "23 Dec 2026 - 24 Dec 2026",
+        "time": "08:30 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/ranjit-barot-gom-26-sbqixwhn",
+        "category": "Music",
         "city": "Jaipur",
         "source": "skillboxes.com"
       },
       {
-        "title": "Rainbow Lit Fest – Queer & Inclusive, 2027",
+        "title": "Thermal and a Quarter: The Messiah Tour – Live at The Piano Man || GOM 26",
         "venue": null,
-        "date": "06 Feb 2027 - 07 Feb 2027",
-        "time": "10:30 AM",
-        "price": "INR 250 - 2000",
-        "url": "https://www.skillboxes.com/events/rainbow-lit-fest-queer-inclusive-2027-sbnvgzlx",
-        "category": "Festivals",
+        "date": "13 Dec 2026 - 14 Dec 2026",
+        "time": "08:30 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/thermal-and-a-quarter-the-messiah-tour-live-at-the-piano-man-gom-26-sbqgsyzw",
+        "category": "Music",
+        "city": "Jaipur",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Merry Till Moonrise",
+        "venue": null,
+        "date": "25 December 2026",
+        "time": "05:00 PM",
+        "price": "INR 1499 - 2999",
+        "url": "https://www.skillboxes.com/events/merry-till-moonrise-sbpnaxiz",
+        "category": "Club Gigs - Music",
         "city": "Jaipur",
         "source": "skillboxes.com"
       },
@@ -3963,34 +3875,12 @@
         "source": "skillboxes.com"
       },
       {
-        "title": "Ode to Bruno Mars",
-        "venue": null,
-        "date": "10 Dec 2026 - 11 Dec 2026",
-        "time": "08:30 PM",
-        "price": "Free",
-        "url": "https://www.skillboxes.com/events/ode-to-bruno-mars-sbmqqlit",
-        "category": "Music",
-        "city": "Jaipur",
-        "source": "skillboxes.com"
-      },
-      {
         "title": "The After - featuring Adam Trigger at Buen outdoor",
         "venue": null,
         "date": "26 Dec 2026 - 26 Dec 2026",
         "time": "10:00 PM",
         "price": "Free",
         "url": "https://www.skillboxes.com/events/the-after-featuring-adam-trigger-at-buen-outdoor-sblflfiq",
-        "category": "Club Gigs - Music",
-        "city": "Jaipur",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Baardos presents: Boom room ft.Fake Tattoos",
-        "venue": null,
-        "date": "13 Dec 2026 - 13 Dec 2026",
-        "time": "10:00 PM",
-        "price": "INR 999",
-        "url": "https://www.skillboxes.com/events/baardos-presents-boom-room-ft-fake-tattoos-sblbbkti",
         "category": "Club Gigs - Music",
         "city": "Jaipur",
         "source": "skillboxes.com"
@@ -4141,6 +4031,17 @@
         "source": "skillboxes.com"
       },
       {
+        "title": "Grassroots Wednesdays : Nyima Vol. 2 Showcase ft Nandini Jiva + Mirael Lia + Chaitra Kalakrishnan + Shruthy Parthasarathy",
+        "venue": null,
+        "date": "13 January 2027",
+        "time": "09:00 PM",
+        "price": "INR 499",
+        "url": "https://www.skillboxes.com/events/grassroots-wednesdays-femme-music-showcase-sbplszps",
+        "category": "Live Music Event",
+        "city": "Kochi",
+        "source": "skillboxes.com"
+      },
+      {
         "title": "J&B Jukebox featuring BLUE",
         "venue": null,
         "date": "11 December 2026",
@@ -4192,6 +4093,61 @@
         "price": "INR 2549 - 200000",
         "url": "https://www.skillboxes.com/events/khalid-live-in-bengaluru-sbntavxl",
         "category": "Music Concerts",
+        "city": "Kochi",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "CrossOver After Hours ft. Almost Human",
+        "venue": null,
+        "date": "18 Dec 2026 - 18 Dec 2026",
+        "time": "07:00 AM",
+        "price": "INR 499",
+        "url": "https://www.skillboxes.com/events/crossover-after-hours-ft-almost-human-sbreuvgb",
+        "category": "Music Festivals",
+        "city": "Kochi",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "REMEMBERING THE REV: AN AVENGED SEVENFOLD TRIBUTE",
+        "venue": null,
+        "date": "27 Dec 2026 - 27 Dec 2026",
+        "time": "06:30 PM",
+        "price": "INR 499",
+        "url": "https://www.skillboxes.com/events/remembering-the-rev-an-avenged-sevenfold-tribute-sbqwbgbl",
+        "category": "Club Gigs - Music",
+        "city": "Kochi",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Jashn E Rooh Sufi Night - BOHO Marathahalli",
+        "venue": null,
+        "date": "19 Dec 2026 - 19 Dec 2026",
+        "time": "08:00 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/jashn-e-rooh-sufi-night-boho-marathahalli-sbqrrlmd",
+        "category": "Live Music Event",
+        "city": "Kochi",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Jashn E Rooh Sufi Night - BOHO Sarjapura",
+        "venue": null,
+        "date": "19 Dec 2026 - 19 Dec 2026",
+        "time": "08:00 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/jashn-e-rooh-sufi-night-boho-sarjapura-sbqpmoem",
+        "category": "Live Music Event",
+        "city": "Kochi",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Jashn E Rooh Sufi Night - BOHO Hebbal",
+        "venue": null,
+        "date": "18 Dec 2026 - 18 Dec 2026",
+        "time": "08:00 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/jashn-e-rooh-sufi-night-boho-hebbal-sbqnhqwv",
+        "category": "Music Event",
         "city": "Kochi",
         "source": "skillboxes.com"
       },
@@ -4313,72 +4269,6 @@
         "price": "INR 899",
         "url": "https://www.skillboxes.com/events/elsewhere-the-legend-kishore-kumar-tribute-bengaluru-candlelight-concert-sbhtsmgv",
         "category": "Music Concerts",
-        "city": "Kochi",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Elsewhere: The Legend – Nusrat Fateh Ali Khan Tribute - BENGALURU (Midnight Qawwali)",
-        "venue": null,
-        "date": "07 Feb 2027 - 07 Feb 2027",
-        "time": "12:00 AM",
-        "price": "INR 999",
-        "url": "https://www.skillboxes.com/events/elsewhere-the-legend-nusrat-fateh-ali-khan-tribute-bengaluru-midnight-qawwali-sbgvqqaq",
-        "category": "Music Concerts",
-        "city": "Kochi",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Elsewhere: The Legend – Nusrat Fateh Ali Khan Tribute - BENGALURU (Midnight Qawwali)",
-        "venue": null,
-        "date": "06 Feb 2027 - 06 Feb 2027",
-        "time": "12:00 AM",
-        "price": "INR 999",
-        "url": "https://www.skillboxes.com/events/elsewhere-the-legend-nusrat-fateh-ali-khan-tribute-bengaluru-midnight-qawwali-sbgtlssz",
-        "category": "Music Concerts",
-        "city": "Kochi",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "SoMAD Y2K - Early 2000s Throwback Party FT. Shiva Manvi, Ritz & Sinister",
-        "venue": null,
-        "date": "26 Dec 2026 - 26 Dec 2026",
-        "time": "08:00 PM",
-        "price": "INR 1999",
-        "url": "https://www.skillboxes.com/events/somad-y2k-early-2000s-throwback-party-ft-shiva-manvi-ritz-sinister-sbeoolbz",
-        "category": "Club Gigs - Music",
-        "city": "Kochi",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Guy Velvet Live at 2 Pints",
-        "venue": null,
-        "date": "12 Dec 2026 - 12 Dec 2026",
-        "time": "07:00 PM",
-        "price": "INR 399",
-        "url": "https://www.skillboxes.com/events/guy-velvet-live-at-2-pints-sbdhszre",
-        "category": "Music Concerts",
-        "city": "Kochi",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "sLick! Presents Marsh @ DND Bangalore",
-        "venue": null,
-        "date": "19 Dec 2026 - 19 Dec 2026",
-        "time": "08:00 PM",
-        "price": "INR 1499",
-        "url": "https://www.skillboxes.com/events/slick-presents-marsh-dnd-bangalore-sbbsdzbt",
-        "category": "Music Concerts",
-        "city": "Kochi",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Nürv x SOCIAL: Frat House - American Pie",
-        "venue": null,
-        "date": "11 Dec 2026 - 11 Dec 2026",
-        "time": "07:00 PM",
-        "price": "INR 2000",
-        "url": "https://www.skillboxes.com/events/nurv-x-social-frat-house-american-pie-sbblpheu",
-        "category": "Club Gigs - Music",
         "city": "Kochi",
         "source": "skillboxes.com"
       }
