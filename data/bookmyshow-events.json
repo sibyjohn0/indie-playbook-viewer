@@ -1,19 +1,414 @@
 {
-  "updated_at": "2026-12-13T14:08:53.540535+00:00",
+  "updated_at": "2026-12-14T15:13:56.459967+00:00",
   "source": "BookMyShow",
-  "total_events": 0,
+  "total_events": 39,
   "cities": {
-    "mumbai": [],
+    "mumbai": [
+      {
+        "title": "Sunburn Festival 2026",
+        "venue": "Mahalaxmi Race Course: Mumbai",
+        "date": "18 December 2026",
+        "time": null,
+        "price": "₹ 2500 onwards",
+        "url": "https://in.bookmyshow.com/events/sunburn-festival-2026/ET00498558",
+        "city": "Mumbai",
+        "source": "bookmyshow.com"
+      },
+      {
+        "title": "Lollapalooza India 2027",
+        "venue": "Mahalaxmi Race Course: Mumbai",
+        "date": "23 January 2027",
+        "time": null,
+        "price": "₹ 4499 onwards",
+        "url": "https://in.bookmyshow.com/events/lollapalooza-india-2027/ET00513740",
+        "city": "Mumbai",
+        "source": "bookmyshow.com"
+      },
+      {
+        "title": "Shivoham ft. Hansraj Raghuwanshi Bhajan - One Life",
+        "venue": "MMRDA Grounds: Mumbai",
+        "date": "10 January 2027",
+        "time": null,
+        "price": "₹ 1499 onwards",
+        "url": "https://in.bookmyshow.com/events/shivoham-ft-hansraj-raghuwanshi-by-one-life/ET00520330",
+        "city": "Mumbai",
+        "source": "bookmyshow.com"
+      },
+      {
+        "title": "Manoj Muntashir's Krishna - Radha Se Ranbhumi Tak",
+        "venue": "The Grand Theatre, NMACC",
+        "date": null,
+        "time": null,
+        "price": "₹ 2000 onwards",
+        "url": "https://in.bookmyshow.com/events/manoj-muntashir-s-krishna-radha-se-ranbhumi-tak/ET00482458",
+        "city": "Mumbai",
+        "source": "bookmyshow.com"
+      },
+      {
+        "title": "Kumar Sanu Live In Concert - MUMBAI",
+        "venue": "Shanmukhananda Hall: Mumbai",
+        "date": null,
+        "time": null,
+        "price": "₹ 1299 onwards",
+        "url": "https://in.bookmyshow.com/events/kumar-sanu-live-in-concert/ET00456485",
+        "city": "Mumbai",
+        "source": "bookmyshow.com"
+      },
+      {
+        "title": "Cassettes and CDs Nostalgia By Avinash Gupta",
+        "venue": "Lake Shore Mall: Thane",
+        "date": null,
+        "time": null,
+        "price": "₹ 999 onwards",
+        "url": "https://in.bookmyshow.com/events/cassettes-and-cds-nostalgia-by-avinash-gupta/ET00428417",
+        "city": "Mumbai",
+        "source": "bookmyshow.com"
+      },
+      {
+        "title": "Carvaan Live: Best Love Songs at NMACC",
+        "venue": "The Studio Theatre, NMACC",
+        "date": null,
+        "time": null,
+        "price": "₹ 1299 onwards",
+        "url": "https://in.bookmyshow.com/events/carvaan-live-best-love-songs-at-nmacc/ET00524128",
+        "city": "Mumbai",
+        "source": "bookmyshow.com"
+      }
+    ],
     "delhi": [],
-    "bengaluru": [],
+    "bengaluru": [
+      {
+        "title": "Sunburn Arena ft. DJ Snake",
+        "venue": "NICE Grounds: Bengaluru",
+        "date": null,
+        "time": null,
+        "price": "₹ 1500 onwards",
+        "url": "https://in.bookmyshow.com/events/sunburn-arena-ft-dj-snake/ET00514999",
+        "city": "Bengaluru",
+        "source": "bookmyshow.com"
+      },
+      {
+        "title": "Tribute to Shreya Ghoshal Sunidhi ChauhanJam Night",
+        "venue": "BudBee Restobar 104: Bengaluru",
+        "date": null,
+        "time": null,
+        "price": "₹ 49 onwards",
+        "url": "https://in.bookmyshow.com/events/tribute-to-shreya-ghoshal-sunidhi-chauhanjam-night/ET00520155",
+        "city": "Bengaluru",
+        "source": "bookmyshow.com"
+      },
+      {
+        "title": "Silaa Sunday Kannada Live Jamming",
+        "venue": "Silaa The Garden Cafe, Malleshwaram: Bengaluru",
+        "date": null,
+        "time": null,
+        "price": "₹ 399",
+        "url": "https://in.bookmyshow.com/events/sunday-kannada-live-jamming/ET00455897",
+        "city": "Bengaluru",
+        "source": "bookmyshow.com"
+      },
+      {
+        "title": "Gajendra Verma- Mann mera Tour Live in Bengaluru",
+        "venue": "Cavore: Bengaluru",
+        "date": null,
+        "time": null,
+        "price": "₹ 1000 onwards",
+        "url": "https://in.bookmyshow.com/events/gajendra-verma-mann-mera-tour-live-in-bengaluru/ET00523943",
+        "city": "Bengaluru",
+        "source": "bookmyshow.com"
+      },
+      {
+        "title": "Foo Fighters India Tour 2027 - Bengaluru",
+        "venue": "Bengaluru LIVE, Bengaluru",
+        "date": null,
+        "time": null,
+        "price": "₹ 4000 onwards",
+        "url": "https://in.bookmyshow.com/events/foo-fighters-india-tour-2027-bengaluru/ET00502948",
+        "city": "Bengaluru",
+        "source": "bookmyshow.com"
+      },
+      {
+        "title": "Telugu Jamming Night",
+        "venue": "BudBee Restobar 104: Bengaluru",
+        "date": null,
+        "time": null,
+        "price": "₹ 49",
+        "url": "https://in.bookmyshow.com/events/telugu-jamming-night/ET00525689",
+        "city": "Bengaluru",
+        "source": "bookmyshow.com"
+      },
+      {
+        "title": "SILAA THURSDAY KANNADA JAMMING",
+        "venue": "Silaa The Garden Cafe, Malleshwaram: Bengaluru",
+        "date": null,
+        "time": null,
+        "price": "₹ 299",
+        "url": "https://in.bookmyshow.com/events/pavan-bhat-live-kannada-jamming/ET00452555",
+        "city": "Bengaluru",
+        "source": "bookmyshow.com"
+      },
+      {
+        "title": "Jamming night",
+        "venue": "URU Brewpark: Bengaluru",
+        "date": null,
+        "time": null,
+        "price": "₹ 250 onwards",
+        "url": "https://in.bookmyshow.com/events/jamming-night/ET00492902",
+        "city": "Bengaluru",
+        "source": "bookmyshow.com"
+      },
+      {
+        "title": "ANIRUDH DJ NIGHT Tribute night",
+        "venue": "BudBee Restobar 104: Bengaluru",
+        "date": null,
+        "time": null,
+        "price": "₹ 49",
+        "url": "https://in.bookmyshow.com/events/anirudh-dj-night-tribute-night/ET00514882",
+        "city": "Bengaluru",
+        "source": "bookmyshow.com"
+      },
+      {
+        "title": "Open Mic Candlelit",
+        "venue": "Kuuguu: Bengaluru",
+        "date": null,
+        "time": null,
+        "price": "₹ 299 onwards",
+        "url": "https://in.bookmyshow.com/events/open-mic-candlelit-glow-flow/ET00429644",
+        "city": "Bengaluru",
+        "source": "bookmyshow.com"
+      }
+    ],
     "hyderabad": [],
     "chennai": [],
     "kolkata": [],
-    "pune": [],
-    "goa": [],
+    "pune": [
+      {
+        "title": "Sunburn Festival 2026",
+        "venue": "Mahalaxmi Race Course: Mumbai",
+        "date": null,
+        "time": null,
+        "price": "₹ 2500 onwards",
+        "url": "https://in.bookmyshow.com/events/sunburn-festival-2026/ET00498558",
+        "city": "Pune",
+        "source": "bookmyshow.com"
+      },
+      {
+        "title": "Vasantotsav 2027 : Celebrating 20 Years of Legacy",
+        "venue": "Suryakant Kakade Farms, Kothrud: Pune",
+        "date": null,
+        "time": null,
+        "price": "₹ 399 onwards",
+        "url": "https://in.bookmyshow.com/events/vasantotsav-2027-celebrating-20-years-of-legacy/ET00524533",
+        "city": "Pune",
+        "source": "bookmyshow.com"
+      },
+      {
+        "title": "Swarazankar Music Festival",
+        "venue": "MIT - WPU Campus: Pune",
+        "date": null,
+        "time": null,
+        "price": "₹ 500 onwards",
+        "url": "https://in.bookmyshow.com/events/swarazankar-music-festival/ET00516365",
+        "city": "Pune",
+        "source": "bookmyshow.com"
+      },
+      {
+        "title": "Rekha Bhardwaj Live in Pune",
+        "venue": "Pandit Farms: Pune",
+        "date": null,
+        "time": null,
+        "price": "₹ 499 onwards",
+        "url": "https://in.bookmyshow.com/events/rekha-bhardwaj-live-in-pune/ET00523175",
+        "city": "Pune",
+        "source": "bookmyshow.com"
+      },
+      {
+        "title": "Aggobai Dhaggobai",
+        "venue": "Yashwantrao Chavan Natyagruha: Pune",
+        "date": null,
+        "time": null,
+        "price": "₹ 300 onwards",
+        "url": "https://in.bookmyshow.com/events/aggobai-dhaggobai/ET00427461",
+        "city": "Pune",
+        "source": "bookmyshow.com"
+      },
+      {
+        "title": "Carvaan Live: Magic of Rafi at Hyatt Pune",
+        "venue": "Hyatt: Pune",
+        "date": null,
+        "time": null,
+        "price": "₹ 1199 onwards",
+        "url": "https://in.bookmyshow.com/events/carvaan-live-magic-of-rafi-at-hyatt-pune/ET00514435",
+        "city": "Pune",
+        "source": "bookmyshow.com"
+      },
+      {
+        "title": "Carvaan Live: Rock with RD Burman at Hyatt Pune",
+        "venue": "Hyatt: Pune",
+        "date": null,
+        "time": null,
+        "price": "₹ 1299 onwards",
+        "url": "https://in.bookmyshow.com/events/carvaan-live-rock-with-rd-burman-at-hyatt-pune/ET00519805",
+        "city": "Pune",
+        "source": "bookmyshow.com"
+      },
+      {
+        "title": "Pavhana Yaylach Lagtay",
+        "venue": "Bal Gandharva Rang Mandir: Pune",
+        "date": null,
+        "time": null,
+        "price": "₹ 500",
+        "url": "https://in.bookmyshow.com/events/pavhana-yaylach-lagtay/ET00509484",
+        "city": "Pune",
+        "source": "bookmyshow.com"
+      }
+    ],
+    "goa": [
+      {
+        "title": "EthnoEntheo Ritual",
+        "venue": "DPedro: Goa",
+        "date": null,
+        "time": null,
+        "price": "₹ 5999",
+        "url": "https://in.bookmyshow.com/events/ethnoentheo-ritual/ET00520633",
+        "city": "Goa",
+        "source": "bookmyshow.com"
+      },
+      {
+        "title": "Goa Sunsplash 2027",
+        "venue": "Thalassa Beach Boutique Resort: Goa",
+        "date": null,
+        "time": null,
+        "price": "₹ 5499 onwards",
+        "url": "https://in.bookmyshow.com/events/goa-sunsplash-2027/ET00516534",
+        "city": "Goa",
+        "source": "bookmyshow.com"
+      },
+      {
+        "title": "Sunburn Arena ft. DJ Snake",
+        "venue": "NICE Grounds: Bengaluru",
+        "date": null,
+        "time": null,
+        "price": "₹ 1500 onwards",
+        "url": "https://in.bookmyshow.com/events/sunburn-arena-ft-dj-snake/ET00514999",
+        "city": "Goa",
+        "source": "bookmyshow.com"
+      },
+      {
+        "title": "MADMEN Live at Hammerzz Goa",
+        "venue": "Hammerzz Nightclub: Goa",
+        "date": null,
+        "time": null,
+        "price": "₹ 2000 onwards",
+        "url": "https://in.bookmyshow.com/events/madmen-live-at-hammerzz-goa/ET00512839",
+        "city": "Goa",
+        "source": "bookmyshow.com"
+      },
+      {
+        "title": "Foo Fighters India Tour 2027 - Bengaluru",
+        "venue": "Bengaluru LIVE, Bengaluru",
+        "date": null,
+        "time": null,
+        "price": "₹ 4000 onwards",
+        "url": "https://in.bookmyshow.com/events/foo-fighters-india-tour-2027-bengaluru/ET00502948",
+        "city": "Goa",
+        "source": "bookmyshow.com"
+      },
+      {
+        "title": "Once in A Xmoon ft.Xompax live",
+        "venue": "HOUSE OF CHAPORA: Goa",
+        "date": null,
+        "time": null,
+        "price": "₹ 1000",
+        "url": "https://in.bookmyshow.com/events/once-in-a-xmoon-ft-xompax-live/ET00524991",
+        "city": "Goa",
+        "source": "bookmyshow.com"
+      },
+      {
+        "title": "Sunburn Festival 2026",
+        "venue": "Mahalaxmi Race Course: Mumbai",
+        "date": null,
+        "time": null,
+        "price": "₹ 2500 onwards",
+        "url": "https://in.bookmyshow.com/events/sunburn-festival-2026/ET00498558",
+        "city": "Goa",
+        "source": "bookmyshow.com"
+      },
+      {
+        "title": "DJ AERREO Live at UNVRS Goa",
+        "venue": "UNVRS Club, Vagator: Goa",
+        "date": null,
+        "time": null,
+        "price": "₹ 1000 onwards",
+        "url": "https://in.bookmyshow.com/events/electric-friday-ft-aerreo-live-at-unvrs-goa/ET00504416",
+        "city": "Goa",
+        "source": "bookmyshow.com"
+      },
+      {
+        "title": "DJ CHETAS LIVE AT UNVRS GOA",
+        "venue": "UNVRS Club, Vagator: Goa",
+        "date": null,
+        "time": null,
+        "price": "₹ 4000 onwards",
+        "url": "https://in.bookmyshow.com/events/dj-chetas-live-at-unvrs-goa/ET00515434",
+        "city": "Goa",
+        "source": "bookmyshow.com"
+      }
+    ],
     "jaipur": [],
     "kochi": [],
     "ahmedabad": [],
-    "chandigarh": []
+    "chandigarh": [
+      {
+        "title": "Lakhwinder Wadali India Tour - Chandigarh",
+        "venue": "Omaxe International Trade Tower: New Chandigarh",
+        "date": null,
+        "time": null,
+        "price": "₹ 499 onwards",
+        "url": "https://in.bookmyshow.com/events/lakhwinder-wadali-india-tour-chandigarh/ET00514011",
+        "city": "Chandigarh",
+        "source": "bookmyshow.com"
+      },
+      {
+        "title": "Taylor Swift BIRTAY EDITION",
+        "venue": "Venue To Be Announced: Mohali",
+        "date": null,
+        "time": null,
+        "price": "₹ 400 onwards",
+        "url": "https://in.bookmyshow.com/events/taylor-swift-the-life-of-a-showgirl-party/ET00460267",
+        "city": "Chandigarh",
+        "source": "bookmyshow.com"
+      },
+      {
+        "title": "BANGR FESTIVAL",
+        "venue": "Venue To Be Announced: Chandigarh",
+        "date": null,
+        "time": null,
+        "price": "₹ 750 onwards",
+        "url": "https://in.bookmyshow.com/events/bangr-festival/ET00510587",
+        "city": "Chandigarh",
+        "source": "bookmyshow.com"
+      },
+      {
+        "title": "Lollapalooza India 2027",
+        "venue": "Mahalaxmi Race Course: Mumbai",
+        "date": null,
+        "time": null,
+        "price": "₹ 4499 onwards",
+        "url": "https://in.bookmyshow.com/events/lollapalooza-india-2027/ET00513740",
+        "city": "Chandigarh",
+        "source": "bookmyshow.com"
+      },
+      {
+        "title": "Foo Fighters India Tour 2027 - Mumbai",
+        "venue": "Mahalaxmi Race Course: Mumbai",
+        "date": null,
+        "time": null,
+        "price": "₹ 4000 onwards",
+        "url": "https://in.bookmyshow.com/events/foo-fighters-india-tour-2027-mumbai/ET00502947",
+        "city": "Chandigarh",
+        "source": "bookmyshow.com"
+      }
+    ]
   }
 }
