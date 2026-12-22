@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-21T06:47:10.460150+00:00",
+  "updated_at": "2026-12-22T07:18:13.535623+00:00",
   "source": "SkillBox (skillboxes.com)",
-  "total_events": 323,
+  "total_events": 314,
   "cities": {
     "mumbai": [
       {
@@ -9,7 +9,7 @@
         "venue": null,
         "date": "17 Jan 2027 - 17 Jan 2027",
         "time": "07:00 PM",
-        "price": "INR 499 - 2999",
+        "price": "INR 499 - 1999",
         "url": "https://www.skillboxes.com/events/eat-or-get-eaten-mumbai-sbvquhvs",
         "category": "Club Gigs - Music",
         "city": "Mumbai",
@@ -27,12 +27,34 @@
         "source": "skillboxes.com"
       },
       {
-        "title": "Jeremy Zucker Live in Mumbai | Debut India Tour 2026",
+        "title": "Friday Night Live – Edition 54",
         "venue": null,
-        "date": "21 December 2026",
+        "date": "25 Dec 2026 - 25 Dec 2026",
+        "time": "09:00 PM",
+        "price": "INR 499",
+        "url": "https://www.skillboxes.com/events/friday-night-live-edition-54-sbyizvfr",
+        "category": "Club Gigs - Music",
+        "city": "Mumbai",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "DARK AWAKENING AFTER PARTY MUMBAI",
+        "venue": null,
+        "date": "17 Jan 2027 - 17 Jan 2027",
         "time": "08:00 PM",
-        "price": "INR 1999 - 2999",
-        "url": "https://www.skillboxes.com/events/jeremy-zucker-live-in-mumbai-debut-india-tour-2026-sbxsyehy",
+        "price": "INR 999",
+        "url": "https://www.skillboxes.com/events/dark-awakening-after-party-mumbai-sbxtroec",
+        "category": "Club Gigs - Music",
+        "city": "Mumbai",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "29th Jan | Jawani4eva | antiSOCIAL, Mumbai",
+        "venue": null,
+        "date": "29 Jan 2027 - 29 Jan 2027",
+        "time": "09:00 PM",
+        "price": "INR 499 - 999",
+        "url": "https://www.skillboxes.com/events/29th-dec-jawani4eva-antisocial-mumbai-sbvbqwte",
         "category": "Club Gigs - Music",
         "city": "Mumbai",
         "source": "skillboxes.com"
@@ -212,17 +234,6 @@
         "category": "Club Gigs - Music",
         "city": "Mumbai",
         "source": "skillboxes.com"
-      },
-      {
-        "title": "Mumbai Life's A Romantic Night Out",
-        "venue": null,
-        "date": "25 Dec 2026 - 25 Dec 2026",
-        "time": "08:00 PM",
-        "price": "INR 3500",
-        "url": "https://www.skillboxes.com/events/mumbai-life-s-a-romantic-night-out-sbpecmfi",
-        "category": "Music Festivals",
-        "city": "Mumbai",
-        "source": "skillboxes.com"
       }
     ],
     "delhi": [
@@ -234,6 +245,28 @@
         "price": "INR 1999 - 7499",
         "url": "https://www.skillboxes.com/events/the-sid-sriram-story-india-tour-2027-sbiamacv",
         "category": "Music Concerts",
+        "city": "Delhi",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Hania Derej Solo || GOM 27",
+        "venue": null,
+        "date": "11 Jan 2027 - 12 Jan 2027",
+        "time": "08:30 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/hania-derej-solo-gom-27-sbwpbaay",
+        "category": "Music",
+        "city": "Delhi",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Hania Derej Solo",
+        "venue": null,
+        "date": "12 Jan 2027 - 13 Jan 2027",
+        "time": "08:30 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/hania-derej-solo-sbwmwcth",
+        "category": "Music",
         "city": "Delhi",
         "source": "skillboxes.com"
       },
@@ -295,7 +328,7 @@
       {
         "title": "Yaaro ki Baithak - Christmas Edition",
         "venue": null,
-        "date": "25 Dec 2026 - 25 Dec 2026",
+        "date": "25 December 2026",
         "time": "06:30 PM",
         "price": "INR 499 - 699",
         "url": "https://www.skillboxes.com/events/india-music-collective-presents-yaaron-ki-baithak-sbnrcavq",
@@ -533,20 +566,20 @@
         "category": "Club Gigs - Music",
         "city": "Delhi",
         "source": "skillboxes.com"
-      },
-      {
-        "title": "Christmas Dinner at Basko ft. Live Band & DJ Sandy",
-        "venue": null,
-        "date": "25 Dec 2026 - 25 Dec 2026",
-        "time": "09:00 PM",
-        "price": "INR 4000 - 8000",
-        "url": "https://www.skillboxes.com/events/christmas-dinner-at-basko-ft-live-band-dj-sandy-sbczeglp",
-        "category": "Club Gigs - Music",
-        "city": "Delhi",
-        "source": "skillboxes.com"
       }
     ],
     "bengaluru": [
+      {
+        "title": "HOUSE OF PUNJAB FT DJ NY X DJ ELECTRO SMASHERS",
+        "venue": null,
+        "date": "27 Dec 2026 - 27 Dec 2026",
+        "time": "08:00 AM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/house-of-punjab-ft-dj-ny-x-dj-electro-smashers-sbxgoeke",
+        "category": "Club Gigs - Music",
+        "city": "Bengaluru",
+        "source": "skillboxes.com"
+      },
       {
         "title": "Apocalyptic Grid 3",
         "venue": null,
@@ -592,6 +625,17 @@
         "source": "skillboxes.com"
       },
       {
+        "title": "Stella Bossi | Bangalore",
+        "venue": null,
+        "date": "02 Jan 2027 - 02 Jan 2027",
+        "time": "06:00 PM",
+        "price": "INR 999 - 1999",
+        "url": "https://www.skillboxes.com/events/stella-bossi-bangalore-sbvgarim",
+        "category": "Club Gigs - Music",
+        "city": "Bengaluru",
+        "source": "skillboxes.com"
+      },
+      {
         "title": "SPACETECH FESTIVAL ARENA NYE Ft. MRAK",
         "venue": null,
         "date": "31 December 2026",
@@ -610,6 +654,39 @@
         "price": "INR 1199 - 3499",
         "url": "https://www.skillboxes.com/events/bengaluru-comic-con-sbnfkenf",
         "category": "Pop Culture & Entertainment",
+        "city": "Bengaluru",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "LITJAM Bengaluru (JP Nagar) - A Year End Special Jam",
+        "venue": null,
+        "date": "27 Dec 2026 - 27 Dec 2026",
+        "time": "06:00 PM",
+        "price": "INR 399",
+        "url": "https://www.skillboxes.com/events/litjam-bengaluru-jp-nagar-a-year-end-special-jam-sbyguxya",
+        "category": "Music Festivals",
+        "city": "Bengaluru",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Redroom presents Masquerade Christmas Ft. Siren",
+        "venue": null,
+        "date": "25 Dec 2026 - 26 Dec 2026",
+        "time": "08:30 PM",
+        "price": "INR 399",
+        "url": "https://www.skillboxes.com/events/redroom-presents-masquerade-christmas-ft-siren-sbvdvuav",
+        "category": "Club Gigs - Music",
+        "city": "Bengaluru",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "THE BIG COUNTDOWN NYE 2027",
+        "venue": null,
+        "date": "31 Dec 2026 - 01 Jan 2027",
+        "time": "08:00 PM",
+        "price": "INR 1770 - 7670",
+        "url": "https://www.skillboxes.com/events/the-big-countdown-nye-2027-sbusxhoo",
+        "category": "New Year 2027",
         "city": "Bengaluru",
         "source": "skillboxes.com"
       },
@@ -731,94 +808,6 @@
         "price": "INR 999 - 3999",
         "url": "https://www.skillboxes.com/events/the-last-pour-of-2026-new-year-s-eve-at-blr-brewing-co-blr-brewing-co-electronic-sbkocwyl",
         "category": "New Year 2027",
-        "city": "Bengaluru",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "oaf. presents 800 Gondomar (Portugal) + Neon Radar",
-        "venue": null,
-        "date": "08 Jan 2027 - 08 Jan 2027",
-        "time": "08:00 PM",
-        "price": "INR 400",
-        "url": "https://www.skillboxes.com/events/oaf-presents-800-gondomar-portugal-neon-radar-sbklxzqu",
-        "category": "Club Gigs - Music",
-        "city": "Bengaluru",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Jakob Bänsch Quartet - \"All The Others” || Bangalore",
-        "venue": null,
-        "date": "16 January 2027",
-        "time": "09:30 PM",
-        "price": "INR 1179 - 2359",
-        "url": "https://www.skillboxes.com/events/jakob-bansch-quartet-all-the-others-bangalore-sbicqxkm",
-        "category": "Music Concerts",
-        "city": "Bengaluru",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "A Festival 2027 – Biggest Open-Air NYE Celebration",
-        "venue": null,
-        "date": "31 Dec 2026 - 31 Dec 2026",
-        "time": "07:00 PM",
-        "price": "INR 499 - 3999",
-        "url": "https://www.skillboxes.com/events/a-festival-2027-biggest-open-air-nye-celebration-sbhtxifw",
-        "category": "Open Air Music Festivals",
-        "city": "Bengaluru",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Jakob Bänsch Quartet - \"All The Others” || Bangalore",
-        "venue": null,
-        "date": "15 January 2027",
-        "time": "09:30 PM",
-        "price": "INR 1179 - 2359",
-        "url": "https://www.skillboxes.com/events/jakob-bansch-quartet-all-the-others-sbhniqix",
-        "category": "Music Concerts",
-        "city": "Bengaluru",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Oud Odyssey || Bangalore",
-        "venue": null,
-        "date": "23 January 2027",
-        "time": "09:30 PM",
-        "price": "INR 2359",
-        "url": "https://www.skillboxes.com/events/oud-odyssey-bangalore-sbgpgucs",
-        "category": "Music Concerts",
-        "city": "Bengaluru",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Oud Odyssey || Bangalore",
-        "venue": null,
-        "date": "22 January 2027",
-        "time": "09:30 PM",
-        "price": "INR 1179 - 2359",
-        "url": "https://www.skillboxes.com/events/oud-odyssey-bangalore-sbgnbwvb",
-        "category": "Music Concerts",
-        "city": "Bengaluru",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Gold School with Shiva Manvi",
-        "venue": null,
-        "date": "06 Jan 2027 - 06 Jan 2027",
-        "time": "09:00 PM",
-        "price": "INR 300",
-        "url": "https://www.skillboxes.com/events/old-school-with-shiva-manvi-sbemojtj",
-        "category": "Club Gigs - Music",
-        "city": "Bengaluru",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Rangmanch — Anjana Issar’s Collective",
-        "venue": null,
-        "date": "26 Dec 2026 - 26 Dec 2026",
-        "time": "07:00 PM",
-        "price": "INR 249",
-        "url": "https://www.skillboxes.com/events/rangmanch-anjana-issar-s-collective-sbebpxhc",
-        "category": "Music Concerts",
         "city": "Bengaluru",
         "source": "skillboxes.com"
       }
@@ -946,6 +935,17 @@
         "source": "skillboxes.com"
       },
       {
+        "title": "HOUSE OF PUNJAB FT DJ NY X DJ ELECTRO SMASHERS",
+        "venue": null,
+        "date": "27 Dec 2026 - 27 Dec 2026",
+        "time": "08:00 AM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/house-of-punjab-ft-dj-ny-x-dj-electro-smashers-sbxgoeke",
+        "category": "Club Gigs - Music",
+        "city": "Hyderabad",
+        "source": "skillboxes.com"
+      },
+      {
         "title": "Apocalyptic Grid 3",
         "venue": null,
         "date": "06 Feb 2027 - 06 Feb 2027",
@@ -990,6 +990,17 @@
         "source": "skillboxes.com"
       },
       {
+        "title": "Stella Bossi | Bangalore",
+        "venue": null,
+        "date": "02 Jan 2027 - 02 Jan 2027",
+        "time": "06:00 PM",
+        "price": "INR 999 - 1999",
+        "url": "https://www.skillboxes.com/events/stella-bossi-bangalore-sbvgarim",
+        "category": "Club Gigs - Music",
+        "city": "Hyderabad",
+        "source": "skillboxes.com"
+      },
+      {
         "title": "SPACETECH FESTIVAL ARENA NYE Ft. MRAK",
         "venue": null,
         "date": "31 December 2026",
@@ -1012,6 +1023,39 @@
         "source": "skillboxes.com"
       },
       {
+        "title": "LITJAM Bengaluru (JP Nagar) - A Year End Special Jam",
+        "venue": null,
+        "date": "27 Dec 2026 - 27 Dec 2026",
+        "time": "06:00 PM",
+        "price": "INR 399",
+        "url": "https://www.skillboxes.com/events/litjam-bengaluru-jp-nagar-a-year-end-special-jam-sbyguxya",
+        "category": "Music Festivals",
+        "city": "Hyderabad",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Redroom presents Masquerade Christmas Ft. Siren",
+        "venue": null,
+        "date": "25 Dec 2026 - 26 Dec 2026",
+        "time": "08:30 PM",
+        "price": "INR 399",
+        "url": "https://www.skillboxes.com/events/redroom-presents-masquerade-christmas-ft-siren-sbvdvuav",
+        "category": "Club Gigs - Music",
+        "city": "Hyderabad",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "THE BIG COUNTDOWN NYE 2027",
+        "venue": null,
+        "date": "31 Dec 2026 - 01 Jan 2027",
+        "time": "08:00 PM",
+        "price": "INR 1770 - 7670",
+        "url": "https://www.skillboxes.com/events/the-big-countdown-nye-2027-sbusxhoo",
+        "category": "New Year 2027",
+        "city": "Hyderabad",
+        "source": "skillboxes.com"
+      },
+      {
         "title": "NYE 2027",
         "venue": null,
         "date": "31 Dec 2026 - 01 Jan 2027",
@@ -1030,94 +1074,6 @@
         "price": "INR 599",
         "url": "https://www.skillboxes.com/events/dead-reckoning-sbprpnxi",
         "category": "Music Concerts",
-        "city": "Hyderabad",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "RANJ x CLIFR + The Dirty Turkeys (USA)",
-        "venue": null,
-        "date": "16 Jan 2027 - 16 Jan 2027",
-        "time": "09:00 PM",
-        "price": "INR 800",
-        "url": "https://www.skillboxes.com/events/ranj-x-clifr-stillintherapy-the-dirty-turkeys-usa-sbmkgpkv",
-        "category": "Club Gigs - Music",
-        "city": "Hyderabad",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "DND Presents: Anyasa — Anjunadeep / Dynamic",
-        "venue": null,
-        "date": "26 Dec 2026 - 26 Dec 2026",
-        "time": "08:00 PM",
-        "price": "INR 299 - 499",
-        "url": "https://www.skillboxes.com/events/dnd-presents-anyasa-anjunadeep-dynamic-sblstlbp",
-        "category": "Club Gigs Music",
-        "city": "Hyderabad",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Straight to BLR 2027 at BLR Brewing Co. – Yelahanka",
-        "venue": null,
-        "date": "31 Dec 2026 - 31 Dec 2026",
-        "time": "07:30 PM",
-        "price": "INR 999 - 3999",
-        "url": "https://www.skillboxes.com/events/straight-to-blr-2027-at-blr-brewing-co-yelahanka-sblhuypi",
-        "category": "New Year 2027",
-        "city": "Hyderabad",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Straight to BLR 2027 at BLR Brewing Co. – Whitefield",
-        "venue": null,
-        "date": "31 Dec 2026 - 31 Dec 2026",
-        "time": "07:30 PM",
-        "price": "INR 999 - 5999",
-        "url": "https://www.skillboxes.com/events/the-last-pour-of-2026-new-year-s-eve-at-blr-brewing-co-whitefield-sblbggsj",
-        "category": "New Year 2027",
-        "city": "Hyderabad",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Straight to BLR 2027 at BLR Brewing Co. – Eco World",
-        "venue": null,
-        "date": "31 Dec 2026 - 31 Dec 2026",
-        "time": "07:30 PM",
-        "price": "INR 999 - 3999",
-        "url": "https://www.skillboxes.com/events/the-last-pour-of-2026-new-year-s-eve-at-blr-brewing-co-eco-world-sbkzbjks",
-        "category": "New Year 2027",
-        "city": "Hyderabad",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Straight to BLR 2027 at BLR Brewing Co. – Marathahalli",
-        "venue": null,
-        "date": "31 Dec 2026 - 31 Dec 2026",
-        "time": "07:30 PM",
-        "price": "INR 999 - 3999",
-        "url": "https://www.skillboxes.com/events/the-last-pour-of-2026-new-year-s-eve-at-blr-brewing-co-ptp-marathahalli-sbkurovk",
-        "category": "New Year 2027",
-        "city": "Hyderabad",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Straight to BLR 2027 at BLR Brewing Co. – HSR Layout",
-        "venue": null,
-        "date": "31 Dec 2026 - 31 Dec 2026",
-        "time": "07:30 PM",
-        "price": "INR 999 - 3999",
-        "url": "https://www.skillboxes.com/events/the-last-pour-of-2026-new-year-s-eve-at-blr-brewing-co-hsr-layout-sbksmrnt",
-        "category": "New Year 2027",
-        "city": "Hyderabad",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Straight to BLR 2027 at BLR Brewing Co. – Kanakapura Road",
-        "venue": null,
-        "date": "31 Dec 2026 - 31 Dec 2026",
-        "time": "07:30 PM",
-        "price": "INR 999 - 3999",
-        "url": "https://www.skillboxes.com/events/the-last-pour-of-2026-new-year-s-eve-at-blr-brewing-co-kanakapura-road-sbkqhugc",
-        "category": "New Year 2027",
         "city": "Hyderabad",
         "source": "skillboxes.com"
       }
@@ -1135,6 +1091,17 @@
         "source": "skillboxes.com"
       },
       {
+        "title": "HOUSE OF PUNJAB FT DJ NY X DJ ELECTRO SMASHERS",
+        "venue": null,
+        "date": "27 Dec 2026 - 27 Dec 2026",
+        "time": "08:00 AM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/house-of-punjab-ft-dj-ny-x-dj-electro-smashers-sbxgoeke",
+        "category": "Club Gigs - Music",
+        "city": "Chennai",
+        "source": "skillboxes.com"
+      },
+      {
         "title": "Apocalyptic Grid 3",
         "venue": null,
         "date": "06 Feb 2027 - 06 Feb 2027",
@@ -1179,6 +1146,17 @@
         "source": "skillboxes.com"
       },
       {
+        "title": "Stella Bossi | Bangalore",
+        "venue": null,
+        "date": "02 Jan 2027 - 02 Jan 2027",
+        "time": "06:00 PM",
+        "price": "INR 999 - 1999",
+        "url": "https://www.skillboxes.com/events/stella-bossi-bangalore-sbvgarim",
+        "category": "Club Gigs - Music",
+        "city": "Chennai",
+        "source": "skillboxes.com"
+      },
+      {
         "title": "SPACETECH FESTIVAL ARENA NYE Ft. MRAK",
         "venue": null,
         "date": "31 December 2026",
@@ -1197,6 +1175,39 @@
         "price": "INR 1199 - 3499",
         "url": "https://www.skillboxes.com/events/bengaluru-comic-con-sbnfkenf",
         "category": "Pop Culture & Entertainment",
+        "city": "Chennai",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "LITJAM Bengaluru (JP Nagar) - A Year End Special Jam",
+        "venue": null,
+        "date": "27 Dec 2026 - 27 Dec 2026",
+        "time": "06:00 PM",
+        "price": "INR 399",
+        "url": "https://www.skillboxes.com/events/litjam-bengaluru-jp-nagar-a-year-end-special-jam-sbyguxya",
+        "category": "Music Festivals",
+        "city": "Chennai",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Redroom presents Masquerade Christmas Ft. Siren",
+        "venue": null,
+        "date": "25 Dec 2026 - 26 Dec 2026",
+        "time": "08:30 PM",
+        "price": "INR 399",
+        "url": "https://www.skillboxes.com/events/redroom-presents-masquerade-christmas-ft-siren-sbvdvuav",
+        "category": "Club Gigs - Music",
+        "city": "Chennai",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "THE BIG COUNTDOWN NYE 2027",
+        "venue": null,
+        "date": "31 Dec 2026 - 01 Jan 2027",
+        "time": "08:00 PM",
+        "price": "INR 1770 - 7670",
+        "url": "https://www.skillboxes.com/events/the-big-countdown-nye-2027-sbusxhoo",
+        "category": "New Year 2027",
         "city": "Chennai",
         "source": "skillboxes.com"
       },
@@ -1307,105 +1318,6 @@
         "price": "INR 999 - 3999",
         "url": "https://www.skillboxes.com/events/the-last-pour-of-2026-new-year-s-eve-at-blr-brewing-co-kanakapura-road-sbkqhugc",
         "category": "New Year 2027",
-        "city": "Chennai",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Straight to BLR 2027 at BLR Brewing Co. – Electronic City",
-        "venue": null,
-        "date": "31 Dec 2026 - 31 Dec 2026",
-        "time": "07:30 PM",
-        "price": "INR 999 - 3999",
-        "url": "https://www.skillboxes.com/events/the-last-pour-of-2026-new-year-s-eve-at-blr-brewing-co-blr-brewing-co-electronic-sbkocwyl",
-        "category": "New Year 2027",
-        "city": "Chennai",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "oaf. presents 800 Gondomar (Portugal) + Neon Radar",
-        "venue": null,
-        "date": "08 Jan 2027 - 08 Jan 2027",
-        "time": "08:00 PM",
-        "price": "INR 400",
-        "url": "https://www.skillboxes.com/events/oaf-presents-800-gondomar-portugal-neon-radar-sbklxzqu",
-        "category": "Club Gigs - Music",
-        "city": "Chennai",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Jakob Bänsch Quartet - \"All The Others” || Bangalore",
-        "venue": null,
-        "date": "16 January 2027",
-        "time": "09:30 PM",
-        "price": "INR 1179 - 2359",
-        "url": "https://www.skillboxes.com/events/jakob-bansch-quartet-all-the-others-bangalore-sbicqxkm",
-        "category": "Music Concerts",
-        "city": "Chennai",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "A Festival 2027 – Biggest Open-Air NYE Celebration",
-        "venue": null,
-        "date": "31 Dec 2026 - 31 Dec 2026",
-        "time": "07:00 PM",
-        "price": "INR 499 - 3999",
-        "url": "https://www.skillboxes.com/events/a-festival-2027-biggest-open-air-nye-celebration-sbhtxifw",
-        "category": "Open Air Music Festivals",
-        "city": "Chennai",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Jakob Bänsch Quartet - \"All The Others” || Bangalore",
-        "venue": null,
-        "date": "15 January 2027",
-        "time": "09:30 PM",
-        "price": "INR 1179 - 2359",
-        "url": "https://www.skillboxes.com/events/jakob-bansch-quartet-all-the-others-sbhniqix",
-        "category": "Music Concerts",
-        "city": "Chennai",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Oud Odyssey || Bangalore",
-        "venue": null,
-        "date": "23 January 2027",
-        "time": "09:30 PM",
-        "price": "INR 2359",
-        "url": "https://www.skillboxes.com/events/oud-odyssey-bangalore-sbgpgucs",
-        "category": "Music Concerts",
-        "city": "Chennai",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Oud Odyssey || Bangalore",
-        "venue": null,
-        "date": "22 January 2027",
-        "time": "09:30 PM",
-        "price": "INR 1179 - 2359",
-        "url": "https://www.skillboxes.com/events/oud-odyssey-bangalore-sbgnbwvb",
-        "category": "Music Concerts",
-        "city": "Chennai",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Gold School with Shiva Manvi",
-        "venue": null,
-        "date": "06 Jan 2027 - 06 Jan 2027",
-        "time": "09:00 PM",
-        "price": "INR 300",
-        "url": "https://www.skillboxes.com/events/old-school-with-shiva-manvi-sbemojtj",
-        "category": "Club Gigs - Music",
-        "city": "Chennai",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Rangmanch — Anjana Issar’s Collective",
-        "venue": null,
-        "date": "26 Dec 2026 - 26 Dec 2026",
-        "time": "07:00 PM",
-        "price": "INR 249",
-        "url": "https://www.skillboxes.com/events/rangmanch-anjana-issar-s-collective-sbebpxhc",
-        "category": "Music Concerts",
         "city": "Chennai",
         "source": "skillboxes.com"
       }
@@ -1676,6 +1588,17 @@
         "source": "skillboxes.com"
       },
       {
+        "title": "Stella Bossi | Bangalore",
+        "venue": null,
+        "date": "02 Jan 2027 - 02 Jan 2027",
+        "time": "06:00 PM",
+        "price": "INR 999 - 1999",
+        "url": "https://www.skillboxes.com/events/stella-bossi-bangalore-sbvgarim",
+        "category": "Club Gigs - Music",
+        "city": "Kolkata",
+        "source": "skillboxes.com"
+      },
+      {
         "title": "The Sid Sriram Story | India Tour 2027 | Jaipur",
         "venue": null,
         "date": "15 Jan 2027 - 15 Jan 2027",
@@ -1746,7 +1669,7 @@
         "venue": null,
         "date": "17 Jan 2027 - 17 Jan 2027",
         "time": "07:00 PM",
-        "price": "INR 499 - 2999",
+        "price": "INR 499 - 1999",
         "url": "https://www.skillboxes.com/events/eat-or-get-eaten-mumbai-sbvquhvs",
         "category": "Club Gigs - Music",
         "city": "Kolkata",
@@ -1768,7 +1691,7 @@
         "venue": null,
         "date": "15 Jan 2027 - 15 Jan 2027",
         "time": "07:00 PM",
-        "price": "INR 499 - 2999",
+        "price": "INR 499 - 1999",
         "url": "https://www.skillboxes.com/events/eat-or-get-eaten-pune-sbvmkngk",
         "category": "Club Gigs - Music",
         "city": "Kolkata",
@@ -1795,17 +1718,6 @@
         "category": "Club Gigs - Music",
         "city": "Kolkata",
         "source": "skillboxes.com"
-      },
-      {
-        "title": "AFRO YOKI TOUR - Mumbai",
-        "venue": null,
-        "date": "22 Dec 2026 - 22 Dec 2026",
-        "time": "08:00 PM",
-        "price": "INR 799 - 2999",
-        "url": "https://www.skillboxes.com/events/afro-yoki-tour-mumbai-sbehuxfz",
-        "category": "Club Gigs - Music",
-        "city": "Kolkata",
-        "source": "skillboxes.com"
       }
     ],
     "pune": [
@@ -1814,7 +1726,7 @@
         "venue": null,
         "date": "15 Jan 2027 - 15 Jan 2027",
         "time": "07:00 PM",
-        "price": "INR 499 - 2999",
+        "price": "INR 499 - 1999",
         "url": "https://www.skillboxes.com/events/eat-or-get-eaten-pune-sbvmkngk",
         "category": "Club Gigs - Music",
         "city": "Pune",
@@ -1891,7 +1803,7 @@
         "venue": null,
         "date": "24 Dec 2026 - 25 Dec 2026",
         "time": "05:00 PM",
-        "price": "INR 1499 - 10999",
+        "price": "INR 799 - 10999",
         "url": "https://www.skillboxes.com/events/cosmic-christmas-2026-sbscmzoe",
         "category": "Club Gigs - Music",
         "city": "Pune",
@@ -1909,11 +1821,22 @@
         "source": "skillboxes.com"
       },
       {
+        "title": "Rhythm Shaw Live Nothing To Lose India Tour 2026 || Pune",
+        "venue": null,
+        "date": "6 January 2027",
+        "time": "08:00 PM",
+        "price": "INR 299 - 599",
+        "url": "https://www.skillboxes.com/events/rhythm-shaw-live-nothing-to-lose-india-tour-2026-pune-sbhyksnk",
+        "category": "Club Gigs - Music",
+        "city": "Pune",
+        "source": "skillboxes.com"
+      },
+      {
         "title": "Eat or Get Eaten || Mumbai",
         "venue": null,
         "date": "17 Jan 2027 - 17 Jan 2027",
         "time": "07:00 PM",
-        "price": "INR 499 - 2999",
+        "price": "INR 499 - 1999",
         "url": "https://www.skillboxes.com/events/eat-or-get-eaten-mumbai-sbvquhvs",
         "category": "Club Gigs - Music",
         "city": "Pune",
@@ -1931,12 +1854,34 @@
         "source": "skillboxes.com"
       },
       {
-        "title": "Jeremy Zucker Live in Mumbai | Debut India Tour 2026",
+        "title": "Friday Night Live – Edition 54",
         "venue": null,
-        "date": "21 December 2026",
+        "date": "25 Dec 2026 - 25 Dec 2026",
+        "time": "09:00 PM",
+        "price": "INR 499",
+        "url": "https://www.skillboxes.com/events/friday-night-live-edition-54-sbyizvfr",
+        "category": "Club Gigs - Music",
+        "city": "Pune",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "DARK AWAKENING AFTER PARTY MUMBAI",
+        "venue": null,
+        "date": "17 Jan 2027 - 17 Jan 2027",
         "time": "08:00 PM",
-        "price": "INR 1999 - 2999",
-        "url": "https://www.skillboxes.com/events/jeremy-zucker-live-in-mumbai-debut-india-tour-2026-sbxsyehy",
+        "price": "INR 999",
+        "url": "https://www.skillboxes.com/events/dark-awakening-after-party-mumbai-sbxtroec",
+        "category": "Club Gigs - Music",
+        "city": "Pune",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "29th Jan | Jawani4eva | antiSOCIAL, Mumbai",
+        "venue": null,
+        "date": "29 Jan 2027 - 29 Jan 2027",
+        "time": "09:00 PM",
+        "price": "INR 499 - 999",
+        "url": "https://www.skillboxes.com/events/29th-dec-jawani4eva-antisocial-mumbai-sbvbqwte",
         "category": "Club Gigs - Music",
         "city": "Pune",
         "source": "skillboxes.com"
@@ -2006,20 +1951,64 @@
         "category": "Club Gigs - Music",
         "city": "Pune",
         "source": "skillboxes.com"
-      },
-      {
-        "title": "BIGGEST PRE-CHRISTMAS BASH 24th December 2026 | Rule34 Mumbai, Kandivali West",
-        "venue": null,
-        "date": "24 Dec 2026 - 24 Dec 2026",
-        "time": "08:30 PM",
-        "price": "INR 499",
-        "url": "https://www.skillboxes.com/events/biggest-pre-christmas-bash-24th-december-2026-rule34-mumbai-kandivali-west-sbovnszt",
-        "category": "Club Gigs - Music",
-        "city": "Pune",
-        "source": "skillboxes.com"
       }
     ],
     "goa": [
+      {
+        "title": "Digital Dialogue x Pandora & Wrathschild Production present: THE SOURCE",
+        "venue": null,
+        "date": "15 Jan 2027 - 15 Jan 2027",
+        "time": "09:00 PM",
+        "price": "INR 2000",
+        "url": "https://www.skillboxes.com/events/digital-dialogue-x-pandora-wrathschild-production-present-the-source-sbycldis",
+        "category": "Club Gigs - Music",
+        "city": "Goa",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "X-Tech: Open Air Xmas Gathering at Salud",
+        "venue": null,
+        "date": "24 Dec 2026 - 24 Dec 2026",
+        "time": "09:00 PM",
+        "price": "INR 1000",
+        "url": "https://www.skillboxes.com/events/x-tech-open-air-xmas-gathering-at-salud-sbvzsszj",
+        "category": "Club Gigs - Music",
+        "city": "Goa",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "X MOON GATHERING – SUPER FULL MOON EDITION",
+        "venue": null,
+        "date": "24 Dec 2026 - 24 Dec 2026",
+        "time": "08:00 PM",
+        "price": "INR 1000",
+        "url": "https://www.skillboxes.com/events/x-moon-gathering-super-full-moon-edition-sbvviykb",
+        "category": "Club Gigs - Music",
+        "city": "Goa",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "FULL SPECTRUM 126.0 | HOUSE OF CHAPORA",
+        "venue": null,
+        "date": "04 Jan 2027 - 04 Jan 2027",
+        "time": "08:00 PM",
+        "price": "INR 1000 - 8000",
+        "url": "https://www.skillboxes.com/events/full-spectrum-126-0-house-of-chapora-sbvougnc",
+        "category": "Club Gigs - Music",
+        "city": "Goa",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "MaydayMayday ft. 800 Gondomar + Still In Therapy",
+        "venue": null,
+        "date": "11 Jan 2027 - 11 Jan 2027",
+        "time": "07:00 PM",
+        "price": "INR 499",
+        "url": "https://www.skillboxes.com/events/maydaymayday-ft-800-gondomar-still-in-therapy-sbuonmzg",
+        "category": "Club Gigs - Music",
+        "city": "Goa",
+        "source": "skillboxes.com"
+      },
       {
         "title": "TUES-TECH 62",
         "venue": null,
@@ -2027,17 +2016,6 @@
         "time": "08:00 PM",
         "price": "INR 1000",
         "url": "https://www.skillboxes.com/events/tues-tech-62-sbswtpce",
-        "category": "Club Gigs - Music",
-        "city": "Goa",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Full Spectrum 125",
-        "venue": null,
-        "date": "21 Dec 2026 - 21 Dec 2026",
-        "time": "08:00 PM",
-        "price": "INR 1000",
-        "url": "https://www.skillboxes.com/events/full-spectrum-125-sbrpydrj",
         "category": "Club Gigs - Music",
         "city": "Goa",
         "source": "skillboxes.com"
@@ -2393,50 +2371,6 @@
         "category": "Club Gigs - Music",
         "city": "Goa",
         "source": "skillboxes.com"
-      },
-      {
-        "title": "HEYA FESTIVAL GOA",
-        "venue": null,
-        "date": "25 Dec 2026 - 27 Dec 2026",
-        "time": "08:00 PM",
-        "price": "INR 699 - 12999",
-        "url": "https://www.skillboxes.com/events/heya-festival-goa-sbhqzbcb",
-        "category": "Open Air Event",
-        "city": "Goa",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Satellite Beachside - 10th Anniversary Edition || Sundowners",
-        "venue": null,
-        "date": "02 Jan 2027 - 04 Jan 2027",
-        "time": "03:00 PM",
-        "price": "INR 2950 - 8850",
-        "url": "https://www.skillboxes.com/events/satellite-beachside-10th-anniversary-edition-sbztgvkp",
-        "category": "Music Festivals",
-        "city": "Goa",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "NYE Blast",
-        "venue": null,
-        "date": "31 Dec 2026 - 02 Jan 2027",
-        "time": "10:00 PM",
-        "price": "INR 4999 - 40000",
-        "url": "https://www.skillboxes.com/events/nye-blast-sbnuitqs",
-        "category": "New Year 2027",
-        "city": "Goa",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Vanaghotra || The Decade Ritual",
-        "venue": null,
-        "date": "31 December - 01 January 2027",
-        "time": "03:00 PM",
-        "price": "INR 3500",
-        "url": "https://www.skillboxes.com/events/vanaghotra-the-decade-ritual",
-        "category": "Club Gigs - Music",
-        "city": "Goa",
-        "source": "skillboxes.com"
       }
     ],
     "chandigarh": [
@@ -2551,6 +2485,17 @@
         "source": "skillboxes.com"
       },
       {
+        "title": "CHICA PRESENTS: NEW YEAR TAKEOVER FT. GABRU BOYS",
+        "venue": null,
+        "date": "31 Dec 2026 - 31 Dec 2026",
+        "time": "08:00 PM",
+        "price": "INR 5999 - 250000",
+        "url": "https://www.skillboxes.com/events/chica-presents-new-year-takeover-ft-gabru-boys-sbvmpjfl",
+        "category": "Club Gigs - Music",
+        "city": "Chandigarh",
+        "source": "skillboxes.com"
+      },
+      {
         "title": "WINTER BALL – MASQUERADE",
         "venue": null,
         "date": "26 Dec 2026 - 27 Dec 2026",
@@ -2580,6 +2525,17 @@
         "price": "INR 349 - 549",
         "url": "https://www.skillboxes.com/events/the-milf-tour-deharadun-sbqijikk",
         "category": "Club Gigs - Music",
+        "city": "Chandigarh",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "The Sufi Edit ft. Nizami Brothers",
+        "venue": null,
+        "date": "23 Dec 2026 - 23 Dec 2026",
+        "time": "09:00 PM",
+        "price": "INR 1500",
+        "url": "https://www.skillboxes.com/events/the-sufi-edit-ft-nizami-brothers-sbvtebck",
+        "category": "Live Music Event",
         "city": "Chandigarh",
         "source": "skillboxes.com"
       },
@@ -2716,6 +2672,28 @@
         "source": "skillboxes.com"
       },
       {
+        "title": "Hania Derej Solo || GOM 27",
+        "venue": null,
+        "date": "11 Jan 2027 - 12 Jan 2027",
+        "time": "08:30 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/hania-derej-solo-gom-27-sbwpbaay",
+        "category": "Music",
+        "city": "Chandigarh",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Hania Derej Solo",
+        "venue": null,
+        "date": "12 Jan 2027 - 13 Jan 2027",
+        "time": "08:30 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/hania-derej-solo-sbwmwcth",
+        "category": "Music",
+        "city": "Chandigarh",
+        "source": "skillboxes.com"
+      },
+      {
         "title": "Lychy Jelly India Tour | New Delhi",
         "venue": null,
         "date": "24 Dec 2026 - 24 Dec 2026",
@@ -2745,39 +2723,6 @@
         "price": "INR 499",
         "url": "https://www.skillboxes.com/events/therapy-isn-t-working-a-night-with-mildly-disturbed-sbrlojcb",
         "category": "Club Gigs - Music",
-        "city": "Chandigarh",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "R. EVOLUTION - Music & Machine",
-        "venue": null,
-        "date": "15 January 2027",
-        "time": "07:30 PM",
-        "price": "INR 2499 - 3499",
-        "url": "https://www.skillboxes.com/events/r-evolution-music-machine-sbqykzid",
-        "category": "Culture and Music",
-        "city": "Chandigarh",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "A Latino Night with KillabeatMaker",
-        "venue": null,
-        "date": "10 Jan 2027 - 11 Jan 2027",
-        "time": "08:30 PM",
-        "price": "Free",
-        "url": "https://www.skillboxes.com/events/a-latino-night-with-killabeatmaker-sbptulez",
-        "category": "Music",
-        "city": "Chandigarh",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Yaaro ki Baithak - Christmas Edition",
-        "venue": null,
-        "date": "25 Dec 2026 - 25 Dec 2026",
-        "time": "06:30 PM",
-        "price": "INR 499 - 699",
-        "url": "https://www.skillboxes.com/events/india-music-collective-presents-yaaron-ki-baithak-sbnrcavq",
-        "category": "Live Music Event",
         "city": "Chandigarh",
         "source": "skillboxes.com"
       }
@@ -2843,7 +2788,7 @@
         "venue": null,
         "date": "17 Jan 2027 - 17 Jan 2027",
         "time": "07:00 PM",
-        "price": "INR 499 - 2999",
+        "price": "INR 499 - 1999",
         "url": "https://www.skillboxes.com/events/eat-or-get-eaten-mumbai-sbvquhvs",
         "category": "Club Gigs - Music",
         "city": "Ahmedabad",
@@ -2861,12 +2806,34 @@
         "source": "skillboxes.com"
       },
       {
-        "title": "Jeremy Zucker Live in Mumbai | Debut India Tour 2026",
+        "title": "Friday Night Live – Edition 54",
         "venue": null,
-        "date": "21 December 2026",
+        "date": "25 Dec 2026 - 25 Dec 2026",
+        "time": "09:00 PM",
+        "price": "INR 499",
+        "url": "https://www.skillboxes.com/events/friday-night-live-edition-54-sbyizvfr",
+        "category": "Club Gigs - Music",
+        "city": "Ahmedabad",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "DARK AWAKENING AFTER PARTY MUMBAI",
+        "venue": null,
+        "date": "17 Jan 2027 - 17 Jan 2027",
         "time": "08:00 PM",
-        "price": "INR 1999 - 2999",
-        "url": "https://www.skillboxes.com/events/jeremy-zucker-live-in-mumbai-debut-india-tour-2026-sbxsyehy",
+        "price": "INR 999",
+        "url": "https://www.skillboxes.com/events/dark-awakening-after-party-mumbai-sbxtroec",
+        "category": "Club Gigs - Music",
+        "city": "Ahmedabad",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "29th Jan | Jawani4eva | antiSOCIAL, Mumbai",
+        "venue": null,
+        "date": "29 Jan 2027 - 29 Jan 2027",
+        "time": "09:00 PM",
+        "price": "INR 499 - 999",
+        "url": "https://www.skillboxes.com/events/29th-dec-jawani4eva-antisocial-mumbai-sbvbqwte",
         "category": "Club Gigs - Music",
         "city": "Ahmedabad",
         "source": "skillboxes.com"
@@ -2980,17 +2947,6 @@
         "category": "Music Concerts",
         "city": "Ahmedabad",
         "source": "skillboxes.com"
-      },
-      {
-        "title": "Elsewhere: The Legend – Kishore Kumar Tribute - MUMBAI (Candlelight Concert)",
-        "venue": null,
-        "date": "29 Jan 2027 - 29 Jan 2027",
-        "time": "09:00 PM",
-        "price": "INR 899",
-        "url": "https://www.skillboxes.com/events/the-legend-kishore-kumar-tribute-sbhpirrn",
-        "category": "Music Concerts",
-        "city": "Ahmedabad",
-        "source": "skillboxes.com"
       }
     ],
     "jaipur": [
@@ -3065,7 +3021,7 @@
         "venue": null,
         "date": "27 Dec 2026 - 27 Dec 2026",
         "time": "08:00 PM",
-        "price": "INR 349 - 499",
+        "price": "INR 349 - 699",
         "url": "https://www.skillboxes.com/events/shots-fired-jaipur-sbcwunex",
         "category": "Club Gigs - Music",
         "city": "Jaipur",
@@ -3241,7 +3197,7 @@
         "venue": null,
         "date": "06 Feb 2027 - 07 Feb 2027",
         "time": "05:00 AM",
-        "price": "INR 1000 - 1500",
+        "price": "INR 1000 - 1999",
         "url": "https://www.skillboxes.com/events/radiant-outpost-festival-sbfjnefi",
         "category": "Music Festivals",
         "city": "Jaipur",
@@ -3259,24 +3215,24 @@
         "source": "skillboxes.com"
       },
       {
-        "title": "Lychy Jelly India Tour | New Delhi",
+        "title": "Hania Derej Solo || GOM 27",
         "venue": null,
-        "date": "24 Dec 2026 - 24 Dec 2026",
-        "time": "09:00 PM",
-        "price": "INR 499",
-        "url": "https://www.skillboxes.com/events/lychy-jelly-india-tour-new-delhi-sbsdbnlh",
-        "category": "Club Gigs - Music",
+        "date": "11 Jan 2027 - 12 Jan 2027",
+        "time": "08:30 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/hania-derej-solo-gom-27-sbwpbaay",
+        "category": "Music",
         "city": "Jaipur",
         "source": "skillboxes.com"
       },
       {
-        "title": "Christmas Levelled Up",
+        "title": "Hania Derej Solo",
         "venue": null,
-        "date": "24 Dec 2026 - 24 Dec 2026",
-        "time": "08:00 PM",
-        "price": "INR 499",
-        "url": "https://www.skillboxes.com/events/christmas-levelled-up-sbsawqdq",
-        "category": "Club Gigs - Music",
+        "date": "12 Jan 2027 - 13 Jan 2027",
+        "time": "08:30 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/hania-derej-solo-sbwmwcth",
+        "category": "Music",
         "city": "Jaipur",
         "source": "skillboxes.com"
       }
@@ -3290,6 +3246,17 @@
         "price": "INR 899 - 3499",
         "url": "https://www.skillboxes.com/events/kochi-comic-con-2027-sbzsxdmn",
         "category": "Pop Culture & Entertainment",
+        "city": "Kochi",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "LITJAM Kochi - Year End Special - A Live Music Jam Show (1)",
+        "venue": null,
+        "date": "27 Dec 2026 - 27 Dec 2026",
+        "time": "05:00 PM",
+        "price": "INR 349",
+        "url": "https://www.skillboxes.com/events/litjam-kochi-year-end-special-a-live-music-jam-show-1-sbxybitk",
+        "category": "Music Festivals",
         "city": "Kochi",
         "source": "skillboxes.com"
       },
@@ -3312,6 +3279,17 @@
         "price": "INR 899 - 1699",
         "url": "https://www.skillboxes.com/events/land-of-amboo-sbkagdij",
         "category": "Music Festivals",
+        "city": "Kochi",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "HOUSE OF PUNJAB FT DJ NY X DJ ELECTRO SMASHERS",
+        "venue": null,
+        "date": "27 Dec 2026 - 27 Dec 2026",
+        "time": "08:00 AM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/house-of-punjab-ft-dj-ny-x-dj-electro-smashers-sbxgoeke",
+        "category": "Club Gigs - Music",
         "city": "Kochi",
         "source": "skillboxes.com"
       },
@@ -3360,6 +3338,17 @@
         "source": "skillboxes.com"
       },
       {
+        "title": "Stella Bossi | Bangalore",
+        "venue": null,
+        "date": "02 Jan 2027 - 02 Jan 2027",
+        "time": "06:00 PM",
+        "price": "INR 999 - 1999",
+        "url": "https://www.skillboxes.com/events/stella-bossi-bangalore-sbvgarim",
+        "category": "Club Gigs - Music",
+        "city": "Kochi",
+        "source": "skillboxes.com"
+      },
+      {
         "title": "SPACETECH FESTIVAL ARENA NYE Ft. MRAK",
         "venue": null,
         "date": "31 December 2026",
@@ -3378,6 +3367,39 @@
         "price": "INR 1199 - 3499",
         "url": "https://www.skillboxes.com/events/bengaluru-comic-con-sbnfkenf",
         "category": "Pop Culture & Entertainment",
+        "city": "Kochi",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "LITJAM Bengaluru (JP Nagar) - A Year End Special Jam",
+        "venue": null,
+        "date": "27 Dec 2026 - 27 Dec 2026",
+        "time": "06:00 PM",
+        "price": "INR 399",
+        "url": "https://www.skillboxes.com/events/litjam-bengaluru-jp-nagar-a-year-end-special-jam-sbyguxya",
+        "category": "Music Festivals",
+        "city": "Kochi",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Redroom presents Masquerade Christmas Ft. Siren",
+        "venue": null,
+        "date": "25 Dec 2026 - 26 Dec 2026",
+        "time": "08:30 PM",
+        "price": "INR 399",
+        "url": "https://www.skillboxes.com/events/redroom-presents-masquerade-christmas-ft-siren-sbvdvuav",
+        "category": "Club Gigs - Music",
+        "city": "Kochi",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "THE BIG COUNTDOWN NYE 2027",
+        "venue": null,
+        "date": "31 Dec 2026 - 01 Jan 2027",
+        "time": "08:00 PM",
+        "price": "INR 1770 - 7670",
+        "url": "https://www.skillboxes.com/events/the-big-countdown-nye-2027-sbusxhoo",
+        "category": "New Year 2027",
         "city": "Kochi",
         "source": "skillboxes.com"
       },
@@ -3455,127 +3477,6 @@
         "price": "INR 999 - 3999",
         "url": "https://www.skillboxes.com/events/the-last-pour-of-2026-new-year-s-eve-at-blr-brewing-co-eco-world-sbkzbjks",
         "category": "New Year 2027",
-        "city": "Kochi",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Straight to BLR 2027 at BLR Brewing Co. – Marathahalli",
-        "venue": null,
-        "date": "31 Dec 2026 - 31 Dec 2026",
-        "time": "07:30 PM",
-        "price": "INR 999 - 3999",
-        "url": "https://www.skillboxes.com/events/the-last-pour-of-2026-new-year-s-eve-at-blr-brewing-co-ptp-marathahalli-sbkurovk",
-        "category": "New Year 2027",
-        "city": "Kochi",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Straight to BLR 2027 at BLR Brewing Co. – HSR Layout",
-        "venue": null,
-        "date": "31 Dec 2026 - 31 Dec 2026",
-        "time": "07:30 PM",
-        "price": "INR 999 - 3999",
-        "url": "https://www.skillboxes.com/events/the-last-pour-of-2026-new-year-s-eve-at-blr-brewing-co-hsr-layout-sbksmrnt",
-        "category": "New Year 2027",
-        "city": "Kochi",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Straight to BLR 2027 at BLR Brewing Co. – Kanakapura Road",
-        "venue": null,
-        "date": "31 Dec 2026 - 31 Dec 2026",
-        "time": "07:30 PM",
-        "price": "INR 999 - 3999",
-        "url": "https://www.skillboxes.com/events/the-last-pour-of-2026-new-year-s-eve-at-blr-brewing-co-kanakapura-road-sbkqhugc",
-        "category": "New Year 2027",
-        "city": "Kochi",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Straight to BLR 2027 at BLR Brewing Co. – Electronic City",
-        "venue": null,
-        "date": "31 Dec 2026 - 31 Dec 2026",
-        "time": "07:30 PM",
-        "price": "INR 999 - 3999",
-        "url": "https://www.skillboxes.com/events/the-last-pour-of-2026-new-year-s-eve-at-blr-brewing-co-blr-brewing-co-electronic-sbkocwyl",
-        "category": "New Year 2027",
-        "city": "Kochi",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "oaf. presents 800 Gondomar (Portugal) + Neon Radar",
-        "venue": null,
-        "date": "08 Jan 2027 - 08 Jan 2027",
-        "time": "08:00 PM",
-        "price": "INR 400",
-        "url": "https://www.skillboxes.com/events/oaf-presents-800-gondomar-portugal-neon-radar-sbklxzqu",
-        "category": "Club Gigs - Music",
-        "city": "Kochi",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Jakob Bänsch Quartet - \"All The Others” || Bangalore",
-        "venue": null,
-        "date": "16 January 2027",
-        "time": "09:30 PM",
-        "price": "INR 1179 - 2359",
-        "url": "https://www.skillboxes.com/events/jakob-bansch-quartet-all-the-others-bangalore-sbicqxkm",
-        "category": "Music Concerts",
-        "city": "Kochi",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "A Festival 2027 – Biggest Open-Air NYE Celebration",
-        "venue": null,
-        "date": "31 Dec 2026 - 31 Dec 2026",
-        "time": "07:00 PM",
-        "price": "INR 499 - 3999",
-        "url": "https://www.skillboxes.com/events/a-festival-2027-biggest-open-air-nye-celebration-sbhtxifw",
-        "category": "Open Air Music Festivals",
-        "city": "Kochi",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Jakob Bänsch Quartet - \"All The Others” || Bangalore",
-        "venue": null,
-        "date": "15 January 2027",
-        "time": "09:30 PM",
-        "price": "INR 1179 - 2359",
-        "url": "https://www.skillboxes.com/events/jakob-bansch-quartet-all-the-others-sbhniqix",
-        "category": "Music Concerts",
-        "city": "Kochi",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Oud Odyssey || Bangalore",
-        "venue": null,
-        "date": "23 January 2027",
-        "time": "09:30 PM",
-        "price": "INR 2359",
-        "url": "https://www.skillboxes.com/events/oud-odyssey-bangalore-sbgpgucs",
-        "category": "Music Concerts",
-        "city": "Kochi",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Oud Odyssey || Bangalore",
-        "venue": null,
-        "date": "22 January 2027",
-        "time": "09:30 PM",
-        "price": "INR 1179 - 2359",
-        "url": "https://www.skillboxes.com/events/oud-odyssey-bangalore-sbgnbwvb",
-        "category": "Music Concerts",
-        "city": "Kochi",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Gold School with Shiva Manvi",
-        "venue": null,
-        "date": "06 Jan 2027 - 06 Jan 2027",
-        "time": "09:00 PM",
-        "price": "INR 300",
-        "url": "https://www.skillboxes.com/events/old-school-with-shiva-manvi-sbemojtj",
-        "category": "Club Gigs - Music",
         "city": "Kochi",
         "source": "skillboxes.com"
       }
