@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-23T06:52:55.140719+00:00",
+  "updated_at": "2026-12-24T07:01:07.321949+00:00",
   "source": "SkillBox (skillboxes.com)",
-  "total_events": 301,
+  "total_events": 319,
   "cities": {
     "mumbai": [
       {
@@ -9,9 +9,20 @@
         "venue": null,
         "date": "26 Dec 2026 - 27 Dec 2026",
         "time": "08:00 PM",
-        "price": "INR 999",
+        "price": "INR 1250",
         "url": "https://www.skillboxes.com/events/unmada-vara-the-pulse-of-prana-one-night-in-mumbai-sbmqvhhu",
         "category": "Club Gigs Music",
+        "city": "Mumbai",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Paradox x Cosy Box presents & Friends live in Mumbai",
+        "venue": null,
+        "date": "25 Dec 2026 - 25 Dec 2026",
+        "time": "08:00 PM",
+        "price": "INR 699 - 1499",
+        "url": "https://www.skillboxes.com/events/paradox-x-cosy-box-presents-friends-live-in-mumbai-sbmoqkad",
+        "category": "Club Gigs - Music",
         "city": "Mumbai",
         "source": "skillboxes.com"
       },
@@ -23,6 +34,17 @@
         "price": "INR 499 - 1999",
         "url": "https://www.skillboxes.com/events/eat-or-get-eaten-mumbai-sbvquhvs",
         "category": "Club Gigs - Music",
+        "city": "Mumbai",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Yaaron Ki Baithak - A Jamming Experience",
+        "venue": null,
+        "date": "31 Dec 2026 - 02 Jan 2027",
+        "time": "07:00 PM",
+        "price": "INR 399 - 499",
+        "url": "https://www.skillboxes.com/events/yaaron-ki-baithak-sbdxkyqv",
+        "category": "Live Music Event",
         "city": "Mumbai",
         "source": "skillboxes.com"
       },
@@ -82,17 +104,6 @@
         "source": "skillboxes.com"
       },
       {
-        "title": "Paradox x Cosy Box presents & Friends live in Mumbai",
-        "venue": null,
-        "date": "25 Dec 2026 - 25 Dec 2026",
-        "time": "08:00 PM",
-        "price": "INR 699 - 1499",
-        "url": "https://www.skillboxes.com/events/paradox-x-cosy-box-presents-friends-live-in-mumbai-sbmoqkad",
-        "category": "Club Gigs - Music",
-        "city": "Mumbai",
-        "source": "skillboxes.com"
-      },
-      {
         "title": "Vernon Noronha, Kamakshi Khanna, and SEN Live at the Warehouse #02",
         "venue": null,
         "date": "12 Feb 2027 - 12 Feb 2027",
@@ -111,17 +122,6 @@
         "price": "INR 2500 - 3000",
         "url": "https://www.skillboxes.com/events/mark-guiliana-drum-clinic-presented-by-drum-house-sbbqdxtd",
         "category": "Education",
-        "city": "Mumbai",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Dead Man’s Face Debut Release Tour || Mumbai",
-        "venue": null,
-        "date": "23 Dec 2026 - 23 Dec 2026",
-        "time": "08:00 PM",
-        "price": "Free",
-        "url": "https://www.skillboxes.com/events/dead-man-s-face-debut-release-tour-mumbai-sbzaidpw",
-        "category": "Club Gigs - Music",
         "city": "Mumbai",
         "source": "skillboxes.com"
       },
@@ -201,9 +201,42 @@
         "category": "Music Concerts",
         "city": "Mumbai",
         "source": "skillboxes.com"
+      },
+      {
+        "title": "Elsewhere: The Legend – Nusrat Fateh Ali Khan Tribute - MUMBAI (Midnight Qawwali)",
+        "venue": null,
+        "date": "31 Jan 2027 - 31 Jan 2027",
+        "time": "12:00 AM",
+        "price": "INR 999",
+        "url": "https://www.skillboxes.com/events/elsewhere-the-legend-nusrat-fateh-ali-khan-tribute-mumbai-midnight-qawwali-sbgpbydr",
+        "category": "Music Concerts",
+        "city": "Mumbai",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "NO LIMITS TOUR || Mumbai",
+        "venue": null,
+        "date": "26 Dec 2026 - 26 Dec 2026",
+        "time": "05:00 PM",
+        "price": "INR 499",
+        "url": "https://www.skillboxes.com/events/no-limits-tour-mumbai-sbezmxog",
+        "category": "Club Gigs - Music",
+        "city": "Mumbai",
+        "source": "skillboxes.com"
       }
     ],
     "delhi": [
+      {
+        "title": "Paradox x Dirty Good presents NOW/NEXT 2027",
+        "venue": null,
+        "date": "31 Dec 2026 - 31 Dec 2026",
+        "time": "08:00 PM",
+        "price": "INR 1500 - 5000",
+        "url": "https://www.skillboxes.com/events/paradox-x-dirty-good-presents-now-next-2027-sbjukvho",
+        "category": "Club Gigs - Music",
+        "city": "Delhi",
+        "source": "skillboxes.com"
+      },
       {
         "title": "The Sid Sriram Story | India Tour 2027 | Delhi",
         "venue": null,
@@ -212,6 +245,17 @@
         "price": "INR 1999 - 7499",
         "url": "https://www.skillboxes.com/events/the-sid-sriram-story-india-tour-2027-sbiamacv",
         "category": "Music Concerts",
+        "city": "Delhi",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Hugel Afters - Girls Don’t Stop",
+        "venue": null,
+        "date": "26 Dec 2026 - 26 Dec 2026",
+        "time": "10:00 PM",
+        "price": "INR 499",
+        "url": "https://www.skillboxes.com/events/hugel-afters-girls-don-t-stop-sbegenvl",
+        "category": "Club Gigs - Music",
         "city": "Delhi",
         "source": "skillboxes.com"
       },
@@ -403,34 +447,12 @@
         "source": "skillboxes.com"
       },
       {
-        "title": "Ranjit Barot Group || GOM 26",
-        "venue": null,
-        "date": "23 Dec 2026 - 24 Dec 2026",
-        "time": "08:30 PM",
-        "price": "Free",
-        "url": "https://www.skillboxes.com/events/ranjit-barot-gom-26-sbqixwhn",
-        "category": "Music",
-        "city": "Delhi",
-        "source": "skillboxes.com"
-      },
-      {
         "title": "Merry Till Moonrise",
         "venue": null,
         "date": "25 December 2026",
         "time": "05:00 PM",
-        "price": "INR 1499 - 2999",
+        "price": "Free",
         "url": "https://www.skillboxes.com/events/merry-till-moonrise-sbpnaxiz",
-        "category": "Club Gigs - Music",
-        "city": "Delhi",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Shots Fired || Delhi",
-        "venue": null,
-        "date": "23 Dec 2026 - 23 Dec 2026",
-        "time": "08:00 PM",
-        "price": "INR 349",
-        "url": "https://www.skillboxes.com/events/shots-fired-delhi-sbnidprz",
         "category": "Club Gigs - Music",
         "city": "Delhi",
         "source": "skillboxes.com"
@@ -614,12 +636,89 @@
         "source": "skillboxes.com"
       },
       {
+        "title": "OBSYDIAN",
+        "venue": null,
+        "date": "16 Jan 2027 - 16 Jan 2027",
+        "time": "08:00 PM",
+        "price": "INR 499",
+        "url": "https://www.skillboxes.com/events/obsydian-sbevmuxa",
+        "category": "Club Gigs - Music",
+        "city": "Bengaluru",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Dark Matter — A Techno Gather Experience",
+        "venue": null,
+        "date": "27 Dec 2026 - 27 Dec 2026",
+        "time": "08:00 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/dark-matter-a-techno-gather-experience-sbcsuknr",
+        "category": "Music Festivals",
+        "city": "Bengaluru",
+        "source": "skillboxes.com"
+      },
+      {
         "title": "Twister",
         "venue": null,
         "date": "27 Dec 2026 - 27 Dec 2026",
         "time": "07:00 PM",
         "price": "INR 499",
         "url": "https://www.skillboxes.com/events/twister-sbbhpeno",
+        "category": "Club Gigs - Music",
+        "city": "Bengaluru",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Karaoke with KJ KATE & LORENZO || 26th Jan 2027",
+        "venue": null,
+        "date": "26 Jan 2027 - 26 Jan 2027",
+        "time": "09:00 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/verse-and-worse-karaoke-with-kj-kate-lorenzo-26th-january-2027-sbbdfjyg",
+        "category": "Club Gigs - Music",
+        "city": "Bengaluru",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Karaoke with KJ KATE & LORENZO || 19th Jan 2027",
+        "venue": null,
+        "date": "19 Jan 2027 - 19 Jan 2027",
+        "time": "09:00 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/verse-and-worse-karaoke-with-kj-kate-lorenzo-19th-january-2027-sbbbamqp",
+        "category": "Club Gigs - Music",
+        "city": "Bengaluru",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Karaoke with KJ KATE & LORENZO || 12th Jan 2027",
+        "venue": null,
+        "date": "12 Jan 2027 - 12 Jan 2027",
+        "time": "09:00 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/verse-and-worse-karaoke-with-kj-kate-lorenzo-12th-january-2027-sbayvpiy",
+        "category": "Club Gigs - Music",
+        "city": "Bengaluru",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Karaoke with KJ KATE & LORENZO || 5th Jan 2027",
+        "venue": null,
+        "date": "05 Jan 2027 - 05 Jan 2027",
+        "time": "09:00 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/verse-and-worse-karaoke-with-kj-kate-lorenzo-sbawqsbh",
+        "category": "Club Gigs - Music",
+        "city": "Bengaluru",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "FREEDOM JAM - Music Festival  (31st anniversary)",
+        "venue": null,
+        "date": "03 Jan 2027 - 03 Jan 2027",
+        "time": "06:00 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/freedom-jam-music-festival-31st-anniversary-sbasgxlz",
         "category": "Club Gigs - Music",
         "city": "Bengaluru",
         "source": "skillboxes.com"
@@ -680,7 +779,7 @@
         "source": "skillboxes.com"
       },
       {
-        "title": "NYE 2027",
+        "title": "ARENA OF LEGENDS NYE 2027",
         "venue": null,
         "date": "31 Dec 2026 - 01 Jan 2027",
         "time": "08:00 AM",
@@ -689,64 +788,20 @@
         "category": "Music Festivals",
         "city": "Bengaluru",
         "source": "skillboxes.com"
-      },
-      {
-        "title": "DEAD RECKONING",
-        "venue": null,
-        "date": "22 Jan 2027 - 22 Jan 2027",
-        "time": "05:00 PM",
-        "price": "INR 599",
-        "url": "https://www.skillboxes.com/events/dead-reckoning-sbprpnxi",
-        "category": "Music Concerts",
-        "city": "Bengaluru",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "RANJ x CLIFR + The Dirty Turkeys (USA)",
-        "venue": null,
-        "date": "16 Jan 2027 - 16 Jan 2027",
-        "time": "09:00 PM",
-        "price": "INR 800",
-        "url": "https://www.skillboxes.com/events/ranj-x-clifr-stillintherapy-the-dirty-turkeys-usa-sbmkgpkv",
-        "category": "Club Gigs - Music",
-        "city": "Bengaluru",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "DND Presents: Anyasa — Anjunadeep / Dynamic",
-        "venue": null,
-        "date": "26 Dec 2026 - 26 Dec 2026",
-        "time": "08:00 PM",
-        "price": "INR 299 - 499",
-        "url": "https://www.skillboxes.com/events/dnd-presents-anyasa-anjunadeep-dynamic-sblstlbp",
-        "category": "Club Gigs Music",
-        "city": "Bengaluru",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Straight to BLR 2027 at BLR Brewing Co. – Yelahanka",
-        "venue": null,
-        "date": "31 Dec 2026 - 31 Dec 2026",
-        "time": "07:30 PM",
-        "price": "INR 999 - 3999",
-        "url": "https://www.skillboxes.com/events/straight-to-blr-2027-at-blr-brewing-co-yelahanka-sblhuypi",
-        "category": "New Year 2027",
-        "city": "Bengaluru",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Straight to BLR 2027 at BLR Brewing Co. – Whitefield",
-        "venue": null,
-        "date": "31 Dec 2026 - 31 Dec 2026",
-        "time": "07:30 PM",
-        "price": "INR 999 - 5999",
-        "url": "https://www.skillboxes.com/events/the-last-pour-of-2026-new-year-s-eve-at-blr-brewing-co-whitefield-sblbggsj",
-        "category": "New Year 2027",
-        "city": "Bengaluru",
-        "source": "skillboxes.com"
       }
     ],
     "hyderabad": [
+      {
+        "title": "AT v46.0 - Dark Helm, Infestation, Rohit H. Sivaram & Stillwater",
+        "venue": null,
+        "date": "08 Jan 2027 - 08 Jan 2027",
+        "time": "08:00 PM",
+        "price": "INR 499",
+        "url": "https://www.skillboxes.com/events/aggressive-tendescies-v46-0-sbdkhowx",
+        "category": "Club Gigs - Music",
+        "city": "Hyderabad",
+        "source": "skillboxes.com"
+      },
       {
         "title": "Pre Christmas Bash - BollyTech Party",
         "venue": null,
@@ -957,6 +1012,28 @@
         "source": "skillboxes.com"
       },
       {
+        "title": "OBSYDIAN",
+        "venue": null,
+        "date": "16 Jan 2027 - 16 Jan 2027",
+        "time": "08:00 PM",
+        "price": "INR 499",
+        "url": "https://www.skillboxes.com/events/obsydian-sbevmuxa",
+        "category": "Club Gigs - Music",
+        "city": "Hyderabad",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Dark Matter — A Techno Gather Experience",
+        "venue": null,
+        "date": "27 Dec 2026 - 27 Dec 2026",
+        "time": "08:00 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/dark-matter-a-techno-gather-experience-sbcsuknr",
+        "category": "Music Festivals",
+        "city": "Hyderabad",
+        "source": "skillboxes.com"
+      },
+      {
         "title": "Twister",
         "venue": null,
         "date": "27 Dec 2026 - 27 Dec 2026",
@@ -968,45 +1045,23 @@
         "source": "skillboxes.com"
       },
       {
-        "title": "The Desert Gala At Beige",
+        "title": "Karaoke with KJ KATE & LORENZO || 26th Jan 2027",
         "venue": null,
-        "date": "31 Dec 2026 - 31 Dec 2026",
-        "time": "08:00 PM",
-        "price": "INR 1499 - 9999",
-        "url": "https://www.skillboxes.com/events/the-desert-gala-at-beige-sbajnihj",
+        "date": "26 Jan 2027 - 26 Jan 2027",
+        "time": "09:00 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/verse-and-worse-karaoke-with-kj-kate-lorenzo-26th-january-2027-sbbdfjyg",
         "category": "Club Gigs - Music",
         "city": "Hyderabad",
         "source": "skillboxes.com"
       },
       {
-        "title": "Kilimanjaro Live | India Tour 2027",
+        "title": "Karaoke with KJ KATE & LORENZO || 19th Jan 2027",
         "venue": null,
-        "date": "02 Jan 2027 - 02 Jan 2027",
-        "time": "08:00 PM",
+        "date": "19 Jan 2027 - 19 Jan 2027",
+        "time": "09:00 PM",
         "price": "Free",
-        "url": "https://www.skillboxes.com/events/kilimanjaro-live-india-tour-2027-sbzamzox",
-        "category": "Club Gigs Music",
-        "city": "Hyderabad",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "LITJAM Bengaluru (JP Nagar) - A Year End Special Jam",
-        "venue": null,
-        "date": "27 Dec 2026 - 27 Dec 2026",
-        "time": "06:00 PM",
-        "price": "INR 399",
-        "url": "https://www.skillboxes.com/events/litjam-bengaluru-jp-nagar-a-year-end-special-jam-sbyguxya",
-        "category": "Music Festivals",
-        "city": "Hyderabad",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Redroom presents Masquerade Christmas Ft. Siren",
-        "venue": null,
-        "date": "25 Dec 2026 - 26 Dec 2026",
-        "time": "08:30 PM",
-        "price": "INR 399",
-        "url": "https://www.skillboxes.com/events/redroom-presents-masquerade-christmas-ft-siren-sbvdvuav",
+        "url": "https://www.skillboxes.com/events/verse-and-worse-karaoke-with-kj-kate-lorenzo-19th-january-2027-sbbbamqp",
         "category": "Club Gigs - Music",
         "city": "Hyderabad",
         "source": "skillboxes.com"
@@ -1113,12 +1168,89 @@
         "source": "skillboxes.com"
       },
       {
+        "title": "OBSYDIAN",
+        "venue": null,
+        "date": "16 Jan 2027 - 16 Jan 2027",
+        "time": "08:00 PM",
+        "price": "INR 499",
+        "url": "https://www.skillboxes.com/events/obsydian-sbevmuxa",
+        "category": "Club Gigs - Music",
+        "city": "Chennai",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Dark Matter — A Techno Gather Experience",
+        "venue": null,
+        "date": "27 Dec 2026 - 27 Dec 2026",
+        "time": "08:00 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/dark-matter-a-techno-gather-experience-sbcsuknr",
+        "category": "Music Festivals",
+        "city": "Chennai",
+        "source": "skillboxes.com"
+      },
+      {
         "title": "Twister",
         "venue": null,
         "date": "27 Dec 2026 - 27 Dec 2026",
         "time": "07:00 PM",
         "price": "INR 499",
         "url": "https://www.skillboxes.com/events/twister-sbbhpeno",
+        "category": "Club Gigs - Music",
+        "city": "Chennai",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Karaoke with KJ KATE & LORENZO || 26th Jan 2027",
+        "venue": null,
+        "date": "26 Jan 2027 - 26 Jan 2027",
+        "time": "09:00 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/verse-and-worse-karaoke-with-kj-kate-lorenzo-26th-january-2027-sbbdfjyg",
+        "category": "Club Gigs - Music",
+        "city": "Chennai",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Karaoke with KJ KATE & LORENZO || 19th Jan 2027",
+        "venue": null,
+        "date": "19 Jan 2027 - 19 Jan 2027",
+        "time": "09:00 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/verse-and-worse-karaoke-with-kj-kate-lorenzo-19th-january-2027-sbbbamqp",
+        "category": "Club Gigs - Music",
+        "city": "Chennai",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Karaoke with KJ KATE & LORENZO || 12th Jan 2027",
+        "venue": null,
+        "date": "12 Jan 2027 - 12 Jan 2027",
+        "time": "09:00 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/verse-and-worse-karaoke-with-kj-kate-lorenzo-12th-january-2027-sbayvpiy",
+        "category": "Club Gigs - Music",
+        "city": "Chennai",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Karaoke with KJ KATE & LORENZO || 5th Jan 2027",
+        "venue": null,
+        "date": "05 Jan 2027 - 05 Jan 2027",
+        "time": "09:00 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/verse-and-worse-karaoke-with-kj-kate-lorenzo-sbawqsbh",
+        "category": "Club Gigs - Music",
+        "city": "Chennai",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "FREEDOM JAM - Music Festival  (31st anniversary)",
+        "venue": null,
+        "date": "03 Jan 2027 - 03 Jan 2027",
+        "time": "06:00 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/freedom-jam-music-festival-31st-anniversary-sbasgxlz",
         "category": "Club Gigs - Music",
         "city": "Chennai",
         "source": "skillboxes.com"
@@ -1179,46 +1311,13 @@
         "source": "skillboxes.com"
       },
       {
-        "title": "NYE 2027",
+        "title": "ARENA OF LEGENDS NYE 2027",
         "venue": null,
         "date": "31 Dec 2026 - 01 Jan 2027",
         "time": "08:00 AM",
         "price": "INR 999",
         "url": "https://www.skillboxes.com/events/nye-2027-sbrwmvoi",
         "category": "Music Festivals",
-        "city": "Chennai",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "DEAD RECKONING",
-        "venue": null,
-        "date": "22 Jan 2027 - 22 Jan 2027",
-        "time": "05:00 PM",
-        "price": "INR 599",
-        "url": "https://www.skillboxes.com/events/dead-reckoning-sbprpnxi",
-        "category": "Music Concerts",
-        "city": "Chennai",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "RANJ x CLIFR + The Dirty Turkeys (USA)",
-        "venue": null,
-        "date": "16 Jan 2027 - 16 Jan 2027",
-        "time": "09:00 PM",
-        "price": "INR 800",
-        "url": "https://www.skillboxes.com/events/ranj-x-clifr-stillintherapy-the-dirty-turkeys-usa-sbmkgpkv",
-        "category": "Club Gigs - Music",
-        "city": "Chennai",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "DND Presents: Anyasa — Anjunadeep / Dynamic",
-        "venue": null,
-        "date": "26 Dec 2026 - 26 Dec 2026",
-        "time": "08:00 PM",
-        "price": "INR 299 - 499",
-        "url": "https://www.skillboxes.com/events/dnd-presents-anyasa-anjunadeep-dynamic-sblstlbp",
-        "category": "Club Gigs Music",
         "city": "Chennai",
         "source": "skillboxes.com"
       }
@@ -1353,6 +1452,17 @@
         "price": "Free",
         "url": "https://www.skillboxes.com/events/kolkata-s-biggest-bts-fan-party-2026-sbplodqr",
         "category": "Music Festivals",
+        "city": "Kolkata",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Foxtail Orchid Festival",
+        "venue": null,
+        "date": "06 February 2027",
+        "time": "06:00 PM",
+        "price": "INR 599",
+        "url": "https://www.skillboxes.com/events/foxtail-orchid-festival-sbczjckq",
+        "category": "Open Air Music Festivals",
         "city": "Kolkata",
         "source": "skillboxes.com"
       },
@@ -1515,9 +1625,31 @@
         "venue": null,
         "date": "26 Dec 2026 - 27 Dec 2026",
         "time": "08:00 PM",
-        "price": "INR 999",
+        "price": "INR 1250",
         "url": "https://www.skillboxes.com/events/unmada-vara-the-pulse-of-prana-one-night-in-mumbai-sbmqvhhu",
         "category": "Club Gigs Music",
+        "city": "Kolkata",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Paradox x Cosy Box presents & Friends live in Mumbai",
+        "venue": null,
+        "date": "25 Dec 2026 - 25 Dec 2026",
+        "time": "08:00 PM",
+        "price": "INR 699 - 1499",
+        "url": "https://www.skillboxes.com/events/paradox-x-cosy-box-presents-friends-live-in-mumbai-sbmoqkad",
+        "category": "Club Gigs - Music",
+        "city": "Kolkata",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Paradox x Dirty Good presents NOW/NEXT 2027",
+        "venue": null,
+        "date": "31 Dec 2026 - 31 Dec 2026",
+        "time": "08:00 PM",
+        "price": "INR 1500 - 5000",
+        "url": "https://www.skillboxes.com/events/paradox-x-dirty-good-presents-now-next-2027-sbjukvho",
+        "category": "Club Gigs - Music",
         "city": "Kolkata",
         "source": "skillboxes.com"
       },
@@ -1539,17 +1671,6 @@
         "time": "10:00 PM",
         "price": "INR 999 - 3999",
         "url": "https://www.skillboxes.com/events/room-xo-presents-hugel-afters-ft-almost-human-th-en-sbhckdwq",
-        "category": "Club Gigs - Music",
-        "city": "Kolkata",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "SOCIAL Presents HARMEEET LIVE - PANJAB TAKEOVER",
-        "venue": null,
-        "date": "23 Dec 2026 - 23 Dec 2026",
-        "time": "08:00 PM",
-        "price": "INR 399 - 1999",
-        "url": "https://www.skillboxes.com/events/social-presents-harmeeet-live-panjab-takeover-sbdxgcru",
         "category": "Club Gigs - Music",
         "city": "Kolkata",
         "source": "skillboxes.com"
@@ -1606,28 +1727,6 @@
         "price": "INR 499 - 1999",
         "url": "https://www.skillboxes.com/events/eat-or-get-eaten-pune-sbvmkngk",
         "category": "Club Gigs - Music",
-        "city": "Kolkata",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Eat or Get Eaten || Noida",
-        "venue": null,
-        "date": "10 Jan 2027 - 10 Jan 2027",
-        "time": "07:00 PM",
-        "price": "INR 499 - 2999",
-        "url": "https://www.skillboxes.com/events/eat-or-get-eaten-noida-sbvkfpyt",
-        "category": "Club Gigs - Music",
-        "city": "Kolkata",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "CHAOS 2027 Proshows – IIM Ahmedabad",
-        "venue": null,
-        "date": "15 Jan 2027 - 17 Jan 2027",
-        "time": "07:00 PM",
-        "price": "INR 199 - 8792",
-        "url": "https://www.skillboxes.com/events/chaos-2027-proshows-iim-ahmedabad-sbbaqusn",
-        "category": "Music Festivals",
         "city": "Kolkata",
         "source": "skillboxes.com"
       }
@@ -1770,9 +1869,20 @@
         "venue": null,
         "date": "26 Dec 2026 - 27 Dec 2026",
         "time": "08:00 PM",
-        "price": "INR 999",
+        "price": "INR 1250",
         "url": "https://www.skillboxes.com/events/unmada-vara-the-pulse-of-prana-one-night-in-mumbai-sbmqvhhu",
         "category": "Club Gigs Music",
+        "city": "Pune",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Paradox x Cosy Box presents & Friends live in Mumbai",
+        "venue": null,
+        "date": "25 Dec 2026 - 25 Dec 2026",
+        "time": "08:00 PM",
+        "price": "INR 699 - 1499",
+        "url": "https://www.skillboxes.com/events/paradox-x-cosy-box-presents-friends-live-in-mumbai-sbmoqkad",
+        "category": "Club Gigs - Music",
         "city": "Pune",
         "source": "skillboxes.com"
       },
@@ -1784,6 +1894,17 @@
         "price": "INR 499 - 1999",
         "url": "https://www.skillboxes.com/events/eat-or-get-eaten-mumbai-sbvquhvs",
         "category": "Club Gigs - Music",
+        "city": "Pune",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Yaaron Ki Baithak - A Jamming Experience",
+        "venue": null,
+        "date": "31 Dec 2026 - 02 Jan 2027",
+        "time": "07:00 PM",
+        "price": "INR 399 - 499",
+        "url": "https://www.skillboxes.com/events/yaaron-ki-baithak-sbdxkyqv",
+        "category": "Live Music Event",
         "city": "Pune",
         "source": "skillboxes.com"
       },
@@ -1843,17 +1964,6 @@
         "source": "skillboxes.com"
       },
       {
-        "title": "Paradox x Cosy Box presents & Friends live in Mumbai",
-        "venue": null,
-        "date": "25 Dec 2026 - 25 Dec 2026",
-        "time": "08:00 PM",
-        "price": "INR 699 - 1499",
-        "url": "https://www.skillboxes.com/events/paradox-x-cosy-box-presents-friends-live-in-mumbai-sbmoqkad",
-        "category": "Club Gigs - Music",
-        "city": "Pune",
-        "source": "skillboxes.com"
-      },
-      {
         "title": "Vernon Noronha, Kamakshi Khanna, and SEN Live at the Warehouse #02",
         "venue": null,
         "date": "12 Feb 2027 - 12 Feb 2027",
@@ -1877,6 +1987,17 @@
       }
     ],
     "goa": [
+      {
+        "title": "SUNDAY NIGHT LIVE — AN OUTDOOR EXPERIENCE!",
+        "venue": null,
+        "date": "03 Jan 2027 - 03 Jan 2027",
+        "time": "08:00 PM",
+        "price": "INR 1000 - 8000",
+        "url": "https://www.skillboxes.com/events/sunday-night-live-an-outdoor-experience-sbdbnzsh",
+        "category": "Club Gigs - Music",
+        "city": "Goa",
+        "source": "skillboxes.com"
+      },
       {
         "title": "CURRENTS — The Elbows + Voyager",
         "venue": null,
@@ -1950,17 +2071,6 @@
         "time": "07:00 PM",
         "price": "INR 499",
         "url": "https://www.skillboxes.com/events/maydaymayday-ft-800-gondomar-still-in-therapy-sbuonmzg",
-        "category": "Club Gigs - Music",
-        "city": "Goa",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Chapora Dance Rituals 67.0: Tech to Trance Edition",
-        "venue": null,
-        "date": "23 Dec 2026 - 23 Dec 2026",
-        "time": "08:00 PM",
-        "price": "INR 1200",
-        "url": "https://www.skillboxes.com/events/chapora-dance-rituals-67-0-tech-to-trance-edition-sbrntgjs",
         "category": "Club Gigs - Music",
         "city": "Goa",
         "source": "skillboxes.com"
@@ -2234,7 +2344,7 @@
         "venue": null,
         "date": "31 Dec 2026 - 31 Dec 2026",
         "time": "08:00 PM",
-        "price": "INR 1500 - 8500",
+        "price": "INR 1500 - 11000",
         "url": "https://www.skillboxes.com/events/chapora-reloaded-new-years-eve-2027-sbnqnmyn",
         "category": "Club Gigs - Music",
         "city": "Goa",
@@ -2375,17 +2485,6 @@
         "source": "skillboxes.com"
       },
       {
-        "title": "SOCIAL Presents HARMEEET LIVE - PANJAB TAKEOVER",
-        "venue": null,
-        "date": "23 Dec 2026 - 23 Dec 2026",
-        "time": "08:00 PM",
-        "price": "INR 399 - 1999",
-        "url": "https://www.skillboxes.com/events/social-presents-harmeeet-live-panjab-takeover-sbdxgcru",
-        "category": "Club Gigs - Music",
-        "city": "Chandigarh",
-        "source": "skillboxes.com"
-      },
-      {
         "title": "VERDICT",
         "venue": null,
         "date": "25 Dec 2026 - 25 Dec 2026",
@@ -2452,13 +2551,24 @@
         "source": "skillboxes.com"
       },
       {
-        "title": "The Sufi Edit ft. Nizami Brothers",
+        "title": "NAUGHTY CHRISTMAS CLUB | BELISARIO",
         "venue": null,
-        "date": "23 Dec 2026 - 23 Dec 2026",
-        "time": "09:00 PM",
-        "price": "INR 1500",
-        "url": "https://www.skillboxes.com/events/the-sufi-edit-ft-nizami-brothers-sbvtebck",
-        "category": "Live Music Event",
+        "date": "24 Dec 2026 - 24 Dec 2026",
+        "time": "11:00 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/naughty-christmas-club-belisario-sbemtfsk",
+        "category": "Club Gigs - Music",
+        "city": "Chandigarh",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "LoneBoY - Year end Affair",
+        "venue": null,
+        "date": "30 Dec 2026 - 30 Dec 2026",
+        "time": "08:00 PM",
+        "price": "INR 299 - 999",
+        "url": "https://www.skillboxes.com/events/loneboy-year-end-affair-sbcxefcz",
+        "category": "Club Gigs - Music",
         "city": "Chandigarh",
         "source": "skillboxes.com"
       },
@@ -2565,8 +2675,8 @@
         "title": "Bad Bard Presents : My Own Christmas (Shovel it)",
         "venue": null,
         "date": "26 Dec 2026 - 26 Dec 2026",
-        "time": "07:00 PM",
-        "price": "INR 299 - 499",
+        "time": "08:00 PM",
+        "price": "INR 299 - 799",
         "url": "https://www.skillboxes.com/events/bad-bard-presents-my-own-christmas-shovel-it-sbixzilx",
         "category": "Music Concerts",
         "city": "Chandigarh",
@@ -2584,6 +2694,17 @@
         "source": "skillboxes.com"
       },
       {
+        "title": "Paradox x Dirty Good presents NOW/NEXT 2027",
+        "venue": null,
+        "date": "31 Dec 2026 - 31 Dec 2026",
+        "time": "08:00 PM",
+        "price": "INR 1500 - 5000",
+        "url": "https://www.skillboxes.com/events/paradox-x-dirty-good-presents-now-next-2027-sbjukvho",
+        "category": "Club Gigs - Music",
+        "city": "Chandigarh",
+        "source": "skillboxes.com"
+      },
+      {
         "title": "The Sid Sriram Story | India Tour 2027 | Delhi",
         "venue": null,
         "date": "06 February 2027",
@@ -2591,6 +2712,17 @@
         "price": "INR 1999 - 7499",
         "url": "https://www.skillboxes.com/events/the-sid-sriram-story-india-tour-2027-sbiamacv",
         "category": "Music Concerts",
+        "city": "Chandigarh",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Hugel Afters - Girls Don’t Stop",
+        "venue": null,
+        "date": "26 Dec 2026 - 26 Dec 2026",
+        "time": "10:00 PM",
+        "price": "INR 499",
+        "url": "https://www.skillboxes.com/events/hugel-afters-girls-don-t-stop-sbegenvl",
+        "category": "Club Gigs - Music",
         "city": "Chandigarh",
         "source": "skillboxes.com"
       },
@@ -2613,28 +2745,6 @@
         "price": "INR 499 - 999",
         "url": "https://www.skillboxes.com/events/baardos-presents-boom-room-ft-solina-sbaattct",
         "category": "Club Gigs - Music",
-        "city": "Chandigarh",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Hania Derej Solo || GOM 27",
-        "venue": null,
-        "date": "11 Jan 2027 - 12 Jan 2027",
-        "time": "08:30 PM",
-        "price": "Free",
-        "url": "https://www.skillboxes.com/events/hania-derej-solo-gom-27-sbwpbaay",
-        "category": "Music",
-        "city": "Chandigarh",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Hania Derej Solo || GOM 27",
-        "venue": null,
-        "date": "12 Jan 2027 - 13 Jan 2027",
-        "time": "08:30 PM",
-        "price": "Free",
-        "url": "https://www.skillboxes.com/events/hania-derej-solo-sbwmwcth",
-        "category": "Music",
         "city": "Chandigarh",
         "source": "skillboxes.com"
       }
@@ -2711,9 +2821,20 @@
         "venue": null,
         "date": "26 Dec 2026 - 27 Dec 2026",
         "time": "08:00 PM",
-        "price": "INR 999",
+        "price": "INR 1250",
         "url": "https://www.skillboxes.com/events/unmada-vara-the-pulse-of-prana-one-night-in-mumbai-sbmqvhhu",
         "category": "Club Gigs Music",
+        "city": "Ahmedabad",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Paradox x Cosy Box presents & Friends live in Mumbai",
+        "venue": null,
+        "date": "25 Dec 2026 - 25 Dec 2026",
+        "time": "08:00 PM",
+        "price": "INR 699 - 1499",
+        "url": "https://www.skillboxes.com/events/paradox-x-cosy-box-presents-friends-live-in-mumbai-sbmoqkad",
+        "category": "Club Gigs - Music",
         "city": "Ahmedabad",
         "source": "skillboxes.com"
       },
@@ -2725,6 +2846,17 @@
         "price": "INR 499 - 1999",
         "url": "https://www.skillboxes.com/events/eat-or-get-eaten-mumbai-sbvquhvs",
         "category": "Club Gigs - Music",
+        "city": "Ahmedabad",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Yaaron Ki Baithak - A Jamming Experience",
+        "venue": null,
+        "date": "31 Dec 2026 - 02 Jan 2027",
+        "time": "07:00 PM",
+        "price": "INR 399 - 499",
+        "url": "https://www.skillboxes.com/events/yaaron-ki-baithak-sbdxkyqv",
+        "category": "Live Music Event",
         "city": "Ahmedabad",
         "source": "skillboxes.com"
       },
@@ -2784,17 +2916,6 @@
         "source": "skillboxes.com"
       },
       {
-        "title": "Paradox x Cosy Box presents & Friends live in Mumbai",
-        "venue": null,
-        "date": "25 Dec 2026 - 25 Dec 2026",
-        "time": "08:00 PM",
-        "price": "INR 699 - 1499",
-        "url": "https://www.skillboxes.com/events/paradox-x-cosy-box-presents-friends-live-in-mumbai-sbmoqkad",
-        "category": "Club Gigs - Music",
-        "city": "Ahmedabad",
-        "source": "skillboxes.com"
-      },
-      {
         "title": "Vernon Noronha, Kamakshi Khanna, and SEN Live at the Warehouse #02",
         "venue": null,
         "date": "12 Feb 2027 - 12 Feb 2027",
@@ -2817,13 +2938,24 @@
         "source": "skillboxes.com"
       },
       {
-        "title": "Dead Man’s Face Debut Release Tour || Mumbai",
+        "title": "BIGGEST PRE-CHRISTMAS BASH 24th December 2026 | Rule34 Mumbai, Kandivali West",
         "venue": null,
-        "date": "23 Dec 2026 - 23 Dec 2026",
-        "time": "08:00 PM",
-        "price": "Free",
-        "url": "https://www.skillboxes.com/events/dead-man-s-face-debut-release-tour-mumbai-sbzaidpw",
+        "date": "24 Dec 2026 - 24 Dec 2026",
+        "time": "08:30 PM",
+        "price": "INR 499",
+        "url": "https://www.skillboxes.com/events/biggest-pre-christmas-bash-24th-december-2026-rule34-mumbai-kandivali-west-sbovnszt",
         "category": "Club Gigs - Music",
+        "city": "Ahmedabad",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Elsewhere: The Legend – KK Tribute (Candlelight Concert)",
+        "venue": null,
+        "date": "30 Jan 2027 - 30 Jan 2027",
+        "time": "06:00 PM",
+        "price": "INR 799",
+        "url": "https://www.skillboxes.com/events/elsewhere-the-legend-kk-tribute-mumbai-candlelight-concert-sbilfqqb",
+        "category": "Music Concerts",
         "city": "Ahmedabad",
         "source": "skillboxes.com"
       }
@@ -2848,6 +2980,17 @@
         "price": "INR 499 - 3500",
         "url": "https://www.skillboxes.com/events/jaipur-music-stage-sbcmawrr",
         "category": "Music Concerts",
+        "city": "Jaipur",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Houdini live at Jaipur",
+        "venue": null,
+        "date": "27 Dec 2026 - 27 Dec 2026",
+        "time": "07:00 PM",
+        "price": "INR 1000 - 2000",
+        "url": "https://www.skillboxes.com/events/houdini-live-at-jaipur-sbedzqnu",
+        "category": "Club Gigs - Music",
         "city": "Jaipur",
         "source": "skillboxes.com"
       },
@@ -2918,6 +3061,17 @@
         "source": "skillboxes.com"
       },
       {
+        "title": "Winterburn Festival Volume 1",
+        "venue": null,
+        "date": "16 Jan 2027 - 16 Jan 2027",
+        "time": "05:00 PM",
+        "price": "INR 800 - 949",
+        "url": "https://www.skillboxes.com/events/winterburn-festival-volume-1-sbyovdgm",
+        "category": "Live Music Event",
+        "city": "Jaipur",
+        "source": "skillboxes.com"
+      },
+      {
         "title": "The MILF Tour | JAIPUR",
         "venue": null,
         "date": "08 Jan 2027 - 08 Jan 2027",
@@ -2931,7 +3085,7 @@
       {
         "title": "Zero Hour",
         "venue": null,
-        "date": "31 Dec 2026 - 31 Dec 2026",
+        "date": "31 Dec 2026 - 01 Jan 2027",
         "time": "05:00 PM",
         "price": "INR 1500 - 150000",
         "url": "https://www.skillboxes.com/events/zero-hour-sbvbhevc",
@@ -2957,6 +3111,17 @@
         "time": "10:00 PM",
         "price": "INR 999 - 3999",
         "url": "https://www.skillboxes.com/events/room-xo-presents-novak-sbxijjtt",
+        "category": "Club Gigs - Music",
+        "city": "Jaipur",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "THE KAI ROOM PRESENTS-FRIENDS OF FRIENDS ED.4",
+        "venue": null,
+        "date": "26 Dec 2026 - 27 Dec 2026",
+        "time": "11:30 PM",
+        "price": "INR 799 - 2499",
+        "url": "https://www.skillboxes.com/events/the-kai-room-presents-friends-of-friends-ed-4-sbdtbebn",
         "category": "Club Gigs - Music",
         "city": "Jaipur",
         "source": "skillboxes.com"
@@ -3090,17 +3255,6 @@
         "price": "INR 1000 - 1999",
         "url": "https://www.skillboxes.com/events/radiant-outpost-festival-sbfjnefi",
         "category": "Music Festivals",
-        "city": "Jaipur",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "The Sid Sriram Story | India Tour 2027 | Delhi",
-        "venue": null,
-        "date": "06 February 2027",
-        "time": "06:00 PM",
-        "price": "INR 1999 - 7499",
-        "url": "https://www.skillboxes.com/events/the-sid-sriram-story-india-tour-2027-sbiamacv",
-        "category": "Music Concerts",
         "city": "Jaipur",
         "source": "skillboxes.com"
       }
@@ -3250,12 +3404,89 @@
         "source": "skillboxes.com"
       },
       {
+        "title": "OBSYDIAN",
+        "venue": null,
+        "date": "16 Jan 2027 - 16 Jan 2027",
+        "time": "08:00 PM",
+        "price": "INR 499",
+        "url": "https://www.skillboxes.com/events/obsydian-sbevmuxa",
+        "category": "Club Gigs - Music",
+        "city": "Kochi",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Dark Matter — A Techno Gather Experience",
+        "venue": null,
+        "date": "27 Dec 2026 - 27 Dec 2026",
+        "time": "08:00 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/dark-matter-a-techno-gather-experience-sbcsuknr",
+        "category": "Music Festivals",
+        "city": "Kochi",
+        "source": "skillboxes.com"
+      },
+      {
         "title": "Twister",
         "venue": null,
         "date": "27 Dec 2026 - 27 Dec 2026",
         "time": "07:00 PM",
         "price": "INR 499",
         "url": "https://www.skillboxes.com/events/twister-sbbhpeno",
+        "category": "Club Gigs - Music",
+        "city": "Kochi",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Karaoke with KJ KATE & LORENZO || 26th Jan 2027",
+        "venue": null,
+        "date": "26 Jan 2027 - 26 Jan 2027",
+        "time": "09:00 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/verse-and-worse-karaoke-with-kj-kate-lorenzo-26th-january-2027-sbbdfjyg",
+        "category": "Club Gigs - Music",
+        "city": "Kochi",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Karaoke with KJ KATE & LORENZO || 19th Jan 2027",
+        "venue": null,
+        "date": "19 Jan 2027 - 19 Jan 2027",
+        "time": "09:00 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/verse-and-worse-karaoke-with-kj-kate-lorenzo-19th-january-2027-sbbbamqp",
+        "category": "Club Gigs - Music",
+        "city": "Kochi",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Karaoke with KJ KATE & LORENZO || 12th Jan 2027",
+        "venue": null,
+        "date": "12 Jan 2027 - 12 Jan 2027",
+        "time": "09:00 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/verse-and-worse-karaoke-with-kj-kate-lorenzo-12th-january-2027-sbayvpiy",
+        "category": "Club Gigs - Music",
+        "city": "Kochi",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Karaoke with KJ KATE & LORENZO || 5th Jan 2027",
+        "venue": null,
+        "date": "05 Jan 2027 - 05 Jan 2027",
+        "time": "09:00 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/verse-and-worse-karaoke-with-kj-kate-lorenzo-sbawqsbh",
+        "category": "Club Gigs - Music",
+        "city": "Kochi",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "FREEDOM JAM - Music Festival  (31st anniversary)",
+        "venue": null,
+        "date": "03 Jan 2027 - 03 Jan 2027",
+        "time": "06:00 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/freedom-jam-music-festival-31st-anniversary-sbasgxlz",
         "category": "Club Gigs - Music",
         "city": "Kochi",
         "source": "skillboxes.com"
@@ -3301,39 +3532,6 @@
         "price": "INR 399",
         "url": "https://www.skillboxes.com/events/redroom-presents-masquerade-christmas-ft-siren-sbvdvuav",
         "category": "Club Gigs - Music",
-        "city": "Kochi",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "THE BIG COUNTDOWN NYE 2027",
-        "venue": null,
-        "date": "31 Dec 2026 - 01 Jan 2027",
-        "time": "08:00 PM",
-        "price": "INR 1770 - 7670",
-        "url": "https://www.skillboxes.com/events/the-big-countdown-nye-2027-sbusxhoo",
-        "category": "New Year 2027",
-        "city": "Kochi",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "NYE 2027",
-        "venue": null,
-        "date": "31 Dec 2026 - 01 Jan 2027",
-        "time": "08:00 AM",
-        "price": "INR 999",
-        "url": "https://www.skillboxes.com/events/nye-2027-sbrwmvoi",
-        "category": "Music Festivals",
-        "city": "Kochi",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "DEAD RECKONING",
-        "venue": null,
-        "date": "22 Jan 2027 - 22 Jan 2027",
-        "time": "05:00 PM",
-        "price": "INR 599",
-        "url": "https://www.skillboxes.com/events/dead-reckoning-sbprpnxi",
-        "category": "Music Concerts",
         "city": "Kochi",
         "source": "skillboxes.com"
       }
