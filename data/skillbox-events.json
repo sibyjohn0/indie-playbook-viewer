@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-30T07:35:51.098761+00:00",
+  "updated_at": "2026-12-31T07:40:35.533862+00:00",
   "source": "SkillBox (skillboxes.com)",
-  "total_events": 272,
+  "total_events": 268,
   "cities": {
     "mumbai": [
       {
@@ -64,7 +64,7 @@
         "venue": null,
         "date": "31 Dec 2026 - 02 Jan 2027",
         "time": "07:00 PM",
-        "price": "INR 399 - 499",
+        "price": "INR 399 - 799",
         "url": "https://www.skillboxes.com/events/yaaron-ki-baithak-sbdxkyqv",
         "category": "Live Music Event",
         "city": "Mumbai",
@@ -179,17 +179,6 @@
         "category": "Music Concerts",
         "city": "Mumbai",
         "source": "skillboxes.com"
-      },
-      {
-        "title": "The Panda-Claus Christmas Experience",
-        "venue": null,
-        "date": "09 Dec 2026 - 31 Dec 2026",
-        "time": "02:00 PM",
-        "price": "INR 199 - 1800",
-        "url": "https://www.skillboxes.com/events/the-panda-claus-christmas-experience-sbhgpcmx",
-        "category": "Festivals",
-        "city": "Mumbai",
-        "source": "skillboxes.com"
       }
     ],
     "delhi": [
@@ -212,6 +201,17 @@
         "price": "INR 1999 - 7499",
         "url": "https://www.skillboxes.com/events/the-sid-sriram-story-india-tour-2027-sbiamacv",
         "category": "Music Concerts",
+        "city": "Delhi",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Darrifourcq Hermia Ceccalci Trio",
+        "venue": null,
+        "date": "13 Jan 2027 - 14 Jan 2027",
+        "time": "08:30 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/darrifourcq-hermia-ceccalci-trio-sbwnaysi",
+        "category": "Music",
         "city": "Delhi",
         "source": "skillboxes.com"
       },
@@ -381,6 +381,17 @@
         "source": "skillboxes.com"
       },
       {
+        "title": "Room XO Presents Blacklist New Year's Eve",
+        "venue": null,
+        "date": "31 Dec 2026 - 01 Jan 2027",
+        "time": "06:00 PM",
+        "price": "INR 1999",
+        "url": "https://www.skillboxes.com/events/room-xo-presents-blacklist-new-year-s-eve-sbwccmgb",
+        "category": "Club Gigs - Music",
+        "city": "Delhi",
+        "source": "skillboxes.com"
+      },
+      {
         "title": "PER SE OPEN AIR NYE CELEBRATION 2027 .. BOLLYWOOD NIGHT",
         "venue": null,
         "date": "31 Dec 2026 - 01 Jan 2027",
@@ -388,6 +399,17 @@
         "price": "INR 4999 - 17999",
         "url": "https://www.skillboxes.com/events/per-se-open-air-nye-celebration-2027-bollywood-night-sbmigocf",
         "category": "Club Gigs - Music",
+        "city": "Delhi",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Mehfil-E-Dillagi - Live at KOCA",
+        "venue": null,
+        "date": "01 Jan 2027 - 01 Jan 2027",
+        "time": "09:00 PM",
+        "price": "INR 499 - 30000",
+        "url": "https://www.skillboxes.com/events/mehfil-e-dillagi-live-at-koca-sbvrdztu",
+        "category": "Music Festivals",
         "city": "Delhi",
         "source": "skillboxes.com"
       },
@@ -412,31 +434,20 @@
         "category": "Music Festivals",
         "city": "Delhi",
         "source": "skillboxes.com"
-      },
-      {
-        "title": "Darrifourcq Hermia Ceccaldi Trio",
-        "venue": null,
-        "date": "14 Jan 2027 - 15 Jan 2027",
-        "time": "08:30 PM",
-        "price": "Free",
-        "url": "https://www.skillboxes.com/events/darrifourcq-hermia-ceccaldi-trio-sbumnlqq",
-        "category": "Music",
-        "city": "Delhi",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "The New Year's Affair at KOCA",
-        "venue": null,
-        "date": "31 Dec 2026 - 31 Dec 2026",
-        "time": "09:00 PM",
-        "price": "INR 6000 - 15000",
-        "url": "https://www.skillboxes.com/events/the-new-year-s-affair-at-koca-sbsutnto",
-        "category": "Music Festivals",
-        "city": "Delhi",
-        "source": "skillboxes.com"
       }
     ],
     "bengaluru": [
+      {
+        "title": "DnBIndia & Friends ft ANAÏS + ANTON INVICTA + VEKTAH & More at Koramangala Social [INVICTA INDIA TOUR 2027]",
+        "venue": null,
+        "date": "10 Jan 2027 - 11 Jan 2027",
+        "time": "03:00 PM",
+        "price": "INR 299 - 899",
+        "url": "https://www.skillboxes.com/events/dnbindia-friends-ft-anais-anton-invicta-vektah-more-at-koramangala-social-invicta-india-tour-2027-sbwpfvzz",
+        "category": "Club Gigs - Music",
+        "city": "Bengaluru",
+        "source": "skillboxes.com"
+      },
       {
         "title": "NYE BLOCK PARTY - LOVE OORU X COHOP AT KORAMANGALA",
         "venue": null,
@@ -623,22 +634,11 @@
         "category": "Club Gigs - Music",
         "city": "Bengaluru",
         "source": "skillboxes.com"
-      },
-      {
-        "title": "Karaoke with Aashish Paul || 26th Jan 2027",
-        "venue": null,
-        "date": "26 Jan 2027 - 26 Jan 2027",
-        "time": "09:00 PM",
-        "price": "Free",
-        "url": "https://www.skillboxes.com/events/verse-and-worse-karaoke-with-kj-kate-lorenzo-26th-january-2027-sbbdfjyg",
-        "category": "Club Gigs - Music",
-        "city": "Bengaluru",
-        "source": "skillboxes.com"
       }
     ],
     "hyderabad": [
       {
-        "title": "DnBIndia pres. ANAÏS & ANTON INVICTA & More [INVICTA INDIA TOUR 2027]",
+        "title": "DnBIndia pres. ANAÏS + ANTON INVICTA & More [INVICTA INDIA TOUR 2027]",
         "venue": null,
         "date": "08 Jan 2027 - 09 Jan 2027",
         "time": "07:00 PM",
@@ -770,6 +770,17 @@
         "source": "skillboxes.com"
       },
       {
+        "title": "DnBIndia & Friends ft ANAÏS + ANTON INVICTA + VEKTAH & More at Koramangala Social [INVICTA INDIA TOUR 2027]",
+        "venue": null,
+        "date": "10 Jan 2027 - 11 Jan 2027",
+        "time": "03:00 PM",
+        "price": "INR 299 - 899",
+        "url": "https://www.skillboxes.com/events/dnbindia-friends-ft-anais-anton-invicta-vektah-more-at-koramangala-social-invicta-india-tour-2027-sbwpfvzz",
+        "category": "Club Gigs - Music",
+        "city": "Hyderabad",
+        "source": "skillboxes.com"
+      },
+      {
         "title": "NYE BLOCK PARTY - LOVE OORU X COHOP AT KORAMANGALA",
         "venue": null,
         "date": "31 Dec 2026 - 31 Dec 2026",
@@ -889,17 +900,6 @@
         "category": "Club Gigs - Music",
         "city": "Hyderabad",
         "source": "skillboxes.com"
-      },
-      {
-        "title": "Advaita presents Unison + Samad Khan",
-        "venue": null,
-        "date": "15 Jan 2027 - 15 Jan 2027",
-        "time": "09:00 PM",
-        "price": "INR 800",
-        "url": "https://www.skillboxes.com/events/advaita-presents-unison-samad-khan-sbjuprgp",
-        "category": "Club Gigs - Music",
-        "city": "Hyderabad",
-        "source": "skillboxes.com"
       }
     ],
     "chennai": [
@@ -922,6 +922,17 @@
         "price": "INR 199",
         "url": "https://www.skillboxes.com/events/bg-s-original-independent-artist-sbjyzlvx",
         "category": "Live Music Event",
+        "city": "Chennai",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "DnBIndia & Friends ft ANAÏS + ANTON INVICTA + VEKTAH & More at Koramangala Social [INVICTA INDIA TOUR 2027]",
+        "venue": null,
+        "date": "10 Jan 2027 - 11 Jan 2027",
+        "time": "03:00 PM",
+        "price": "INR 299 - 899",
+        "url": "https://www.skillboxes.com/events/dnbindia-friends-ft-anais-anton-invicta-vektah-more-at-koramangala-social-invicta-india-tour-2027-sbwpfvzz",
+        "category": "Club Gigs - Music",
         "city": "Chennai",
         "source": "skillboxes.com"
       },
@@ -1075,17 +1086,6 @@
         "time": "08:00 PM",
         "price": "Free",
         "url": "https://www.skillboxes.com/events/portal-2027-dj-mark-enters-the-future-at-hod-club-sbgwahys",
-        "category": "Club Gigs - Music",
-        "city": "Chennai",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Portal 2027 | DJ Sam and DJ Sisco at HOD CLUB",
-        "venue": null,
-        "date": "01 Jan 2027 - 02 Jan 2027",
-        "time": "08:00 PM",
-        "price": "Free",
-        "url": "https://www.skillboxes.com/events/portal-2027-dj-sam-and-dj-sisco-at-hod-club-sbgtvkrb",
         "category": "Club Gigs - Music",
         "city": "Chennai",
         "source": "skillboxes.com"
@@ -1269,6 +1269,17 @@
         "source": "skillboxes.com"
       },
       {
+        "title": "Room XO Presents Blacklist New Year's Eve",
+        "venue": null,
+        "date": "31 Dec 2026 - 01 Jan 2027",
+        "time": "06:00 PM",
+        "price": "INR 1999",
+        "url": "https://www.skillboxes.com/events/room-xo-presents-blacklist-new-year-s-eve-sbwccmgb",
+        "category": "Club Gigs - Music",
+        "city": "Kolkata",
+        "source": "skillboxes.com"
+      },
+      {
         "title": "PER SE OPEN AIR NYE CELEBRATION 2027 .. BOLLYWOOD NIGHT",
         "venue": null,
         "date": "31 Dec 2026 - 01 Jan 2027",
@@ -1421,17 +1432,6 @@
         "category": "Pop Culture & Entertainment",
         "city": "Kolkata",
         "source": "skillboxes.com"
-      },
-      {
-        "title": "Kochi Comic Con 2027",
-        "venue": null,
-        "date": "30 Jan 2027 - 31 Jan 2027",
-        "time": "11:00 AM",
-        "price": "INR 899 - 3499",
-        "url": "https://www.skillboxes.com/events/kochi-comic-con-2027-sbzsxdmn",
-        "category": "Pop Culture & Entertainment",
-        "city": "Kolkata",
-        "source": "skillboxes.com"
       }
     ],
     "pune": [
@@ -1469,20 +1469,9 @@
         "source": "skillboxes.com"
       },
       {
-        "title": "Retro Classics by Abji & The Groovers",
-        "venue": null,
-        "date": "31 Dec 2026 - 31 Dec 2026",
-        "time": "08:00 PM",
-        "price": "INR 645",
-        "url": "https://www.skillboxes.com/events/retro-classics-by-abji-the-grooves-sbfzynbd",
-        "category": "Cafe Gigs",
-        "city": "Pune",
-        "source": "skillboxes.com"
-      },
-      {
         "title": "Mad Dawg Tour || Pune",
         "venue": null,
-        "date": "TBA",
+        "date": "27 January 2027",
         "time": "08:00 PM",
         "price": "INR 499 - 3000",
         "url": "https://www.skillboxes.com/events/mad-dawg-tour-pune-sbbppjwa",
@@ -1561,7 +1550,7 @@
         "venue": null,
         "date": "31 Dec 2026 - 02 Jan 2027",
         "time": "07:00 PM",
-        "price": "INR 399 - 499",
+        "price": "INR 399 - 799",
         "url": "https://www.skillboxes.com/events/yaaron-ki-baithak-sbdxkyqv",
         "category": "Live Music Event",
         "city": "Pune",
@@ -1713,17 +1702,6 @@
         "source": "skillboxes.com"
       },
       {
-        "title": "CURRENTS — The Elbows + Voyager",
-        "venue": null,
-        "date": "30 Dec 2026 - 30 Dec 2026",
-        "time": "09:00 PM",
-        "price": "INR 499",
-        "url": "https://www.skillboxes.com/events/currents-the-elbows-voyager-sbckavjb",
-        "category": "Club Gigs - Music",
-        "city": "Goa",
-        "source": "skillboxes.com"
-      },
-      {
         "title": "Digital Dialogue x Pandora & Wrathschild Production present: THE SOURCE",
         "venue": null,
         "date": "15 Jan 2027 - 15 Jan 2027",
@@ -1750,7 +1728,7 @@
         "venue": null,
         "date": "11 Jan 2027 - 11 Jan 2027",
         "time": "07:00 PM",
-        "price": "INR 499",
+        "price": "INR 299 - 499",
         "url": "https://www.skillboxes.com/events/maydaymayday-ft-800-gondomar-still-in-therapy-sbuonmzg",
         "category": "Club Gigs - Music",
         "city": "Goa",
@@ -1779,28 +1757,6 @@
         "source": "skillboxes.com"
       },
       {
-        "title": "The Elbows featuring Shantam & Elvis Lobo",
-        "venue": null,
-        "date": "30 Dec 2026 - 30 Dec 2026",
-        "time": "09:00 PM",
-        "price": "INR 499",
-        "url": "https://www.skillboxes.com/events/andrey-igor-duo-live-blues-rock-n-roll-sbqjcsgo",
-        "category": "Club Gigs - Music",
-        "city": "Goa",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Jungle Rave",
-        "venue": null,
-        "date": "30 Dec 2026 - 30 Dec 2026",
-        "time": "08:00 PM",
-        "price": "INR 1000",
-        "url": "https://www.skillboxes.com/events/jungle-rave-sbnvlvky",
-        "category": "Club Gigs - Music",
-        "city": "Goa",
-        "source": "skillboxes.com"
-      },
-      {
         "title": "NYE WEEKENDER",
         "venue": null,
         "date": "30 Dec 2026 - 02 Jan 2027",
@@ -1819,17 +1775,6 @@
         "price": "INR 2950 - 14160",
         "url": "https://www.skillboxes.com/events/satellite-beachside-10th-anniversary-edition-copy-sbtsgwcq",
         "category": "Music Festivals",
-        "city": "Goa",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "EVP / REALITY GRID",
-        "venue": null,
-        "date": "29 Dec 2026 - 30 Dec 2026",
-        "time": "09:00 PM",
-        "price": "INR 1300",
-        "url": "https://www.skillboxes.com/events/evp-reality-grid-sbtfdmis",
-        "category": "Club Gigs - Music",
         "city": "Goa",
         "source": "skillboxes.com"
       },
@@ -1856,22 +1801,11 @@
         "source": "skillboxes.com"
       },
       {
-        "title": "PHOENIX GATHERING",
-        "venue": null,
-        "date": "30 Dec 2026 - 30 Dec 2026",
-        "time": "08:00 PM",
-        "price": "INR 1500 - 10000",
-        "url": "https://www.skillboxes.com/events/phoenix-gathering-sbnoipqw",
-        "category": "Club Gigs - Music",
-        "city": "Goa",
-        "source": "skillboxes.com"
-      },
-      {
         "title": "SUNNY SIDE UP || 2026 - 2027",
         "venue": null,
         "date": "29 Dec 2026 - 01 Jan 2027",
         "time": "03:00 AM",
-        "price": "INR 2000 - 20000",
+        "price": "INR 2000 - 8000",
         "url": "https://www.skillboxes.com/events/sunny-side-up-sbvuponx",
         "category": "Music Festivals",
         "city": "Goa",
@@ -1955,20 +1889,9 @@
         "source": "skillboxes.com"
       },
       {
-        "title": "Retro Classics by Abji & The Groovers",
-        "venue": null,
-        "date": "31 Dec 2026 - 31 Dec 2026",
-        "time": "08:00 PM",
-        "price": "INR 645",
-        "url": "https://www.skillboxes.com/events/retro-classics-by-abji-the-grooves-sbfzynbd",
-        "category": "Cafe Gigs",
-        "city": "Goa",
-        "source": "skillboxes.com"
-      },
-      {
         "title": "Mad Dawg Tour || Pune",
         "venue": null,
-        "date": "TBA",
+        "date": "27 January 2027",
         "time": "08:00 PM",
         "price": "INR 499 - 3000",
         "url": "https://www.skillboxes.com/events/mad-dawg-tour-pune-sbbppjwa",
@@ -2008,6 +1931,17 @@
         "category": "Music Event",
         "city": "Goa",
         "source": "skillboxes.com"
+      },
+      {
+        "title": "TBM PRESENTS NEON GRAVEYARD || Mumbai",
+        "venue": null,
+        "date": "31 Jan 2027 - 31 Jan 2027",
+        "time": "08:00 PM",
+        "price": "INR 1199",
+        "url": "https://www.skillboxes.com/events/tbm-presents-neon-graveyard-mumbai-sbrywova",
+        "category": "Club Gigs - Music",
+        "city": "Goa",
+        "source": "skillboxes.com"
       }
     ],
     "chandigarh": [
@@ -2016,7 +1950,7 @@
         "venue": null,
         "date": "01 Jan 2027 - 01 Jan 2027",
         "time": "08:00 PM",
-        "price": "INR 699 - 2999",
+        "price": "INR 999 - 2999",
         "url": "https://www.skillboxes.com/events/helipad-afters-sbngikik",
         "category": "Club Gigs - Music",
         "city": "Chandigarh",
@@ -2115,9 +2049,20 @@
         "venue": null,
         "date": "31 Dec 2026 - 31 Dec 2026",
         "time": "06:00 PM",
-        "price": "INR 1179 - 8845",
+        "price": "INR 1179 - 2360",
         "url": "https://www.skillboxes.com/events/raverx-new-year-party-2026-27-sbozxnpb",
         "category": "New Year 2027",
+        "city": "Chandigarh",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Divyam-Khwaab || Dehradun",
+        "venue": null,
+        "date": "29 Jan 2027 - 29 Jan 2027",
+        "time": "08:00 PM",
+        "price": "INR 499",
+        "url": "https://www.skillboxes.com/events/divyam-khwaab-dehradun-sbwtpqph",
+        "category": "Music Event",
         "city": "Chandigarh",
         "source": "skillboxes.com"
       },
@@ -2159,7 +2104,7 @@
         "venue": null,
         "date": "16 Jan 2027 - 16 Jan 2027",
         "time": "07:00 PM",
-        "price": "INR 99",
+        "price": "INR 149",
         "url": "https://www.skillboxes.com/events/kartik-kay-live-delhi-one-artist-one-stage-an-unforgettable-night-sbsbbmcr",
         "category": "Music Concerts",
         "city": "Chandigarh",
@@ -2184,17 +2129,6 @@
         "price": "INR 499",
         "url": "https://www.skillboxes.com/events/nye-with-harmeeet-bianco-south-ex-ii-delhi-sbipzddl",
         "category": "New Year 2027",
-        "city": "Chandigarh",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "LoneBoY - Year end Affair",
-        "venue": null,
-        "date": "30 Dec 2026 - 30 Dec 2026",
-        "time": "08:00 PM",
-        "price": "INR 299 - 999",
-        "url": "https://www.skillboxes.com/events/loneboy-year-end-affair-sbcxefcz",
-        "category": "Club Gigs - Music",
         "city": "Chandigarh",
         "source": "skillboxes.com"
       },
@@ -2316,6 +2250,17 @@
         "price": "INR 1999 - 7499",
         "url": "https://www.skillboxes.com/events/the-sid-sriram-story-india-tour-2027-sbiamacv",
         "category": "Music Concerts",
+        "city": "Chandigarh",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Darrifourcq Hermia Ceccalci Trio",
+        "venue": null,
+        "date": "13 Jan 2027 - 14 Jan 2027",
+        "time": "08:30 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/darrifourcq-hermia-ceccalci-trio-sbwnaysi",
+        "category": "Music",
         "city": "Chandigarh",
         "source": "skillboxes.com"
       },
@@ -2447,7 +2392,7 @@
         "venue": null,
         "date": "31 Dec 2026 - 02 Jan 2027",
         "time": "07:00 PM",
-        "price": "INR 399 - 499",
+        "price": "INR 399 - 799",
         "url": "https://www.skillboxes.com/events/yaaron-ki-baithak-sbdxkyqv",
         "category": "Live Music Event",
         "city": "Ahmedabad",
@@ -2654,6 +2599,17 @@
         "source": "skillboxes.com"
       },
       {
+        "title": "Room XO Presents Blacklist New Year's Eve",
+        "venue": null,
+        "date": "31 Dec 2026 - 01 Jan 2027",
+        "time": "06:00 PM",
+        "price": "INR 1999",
+        "url": "https://www.skillboxes.com/events/room-xo-presents-blacklist-new-year-s-eve-sbwccmgb",
+        "category": "Club Gigs - Music",
+        "city": "Jaipur",
+        "source": "skillboxes.com"
+      },
+      {
         "title": "PER SE OPEN AIR NYE CELEBRATION 2027 .. BOLLYWOOD NIGHT",
         "venue": null,
         "date": "31 Dec 2026 - 01 Jan 2027",
@@ -2661,6 +2617,17 @@
         "price": "INR 4999 - 17999",
         "url": "https://www.skillboxes.com/events/per-se-open-air-nye-celebration-2027-bollywood-night-sbmigocf",
         "category": "Club Gigs - Music",
+        "city": "Jaipur",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "Mehfil-E-Dillagi - Live at KOCA",
+        "venue": null,
+        "date": "01 Jan 2027 - 01 Jan 2027",
+        "time": "09:00 PM",
+        "price": "INR 499 - 30000",
+        "url": "https://www.skillboxes.com/events/mehfil-e-dillagi-live-at-koca-sbvrdztu",
+        "category": "Music Festivals",
         "city": "Jaipur",
         "source": "skillboxes.com"
       },
@@ -2753,17 +2720,6 @@
         "source": "skillboxes.com"
       },
       {
-        "title": "Room XO Presents Bass Queens ft. Stellla Bossi",
-        "venue": null,
-        "date": "30 Dec 2026 - 31 Dec 2026",
-        "time": "10:00 PM",
-        "price": "INR 999 - 4999",
-        "url": "https://www.skillboxes.com/events/room-xo-presents-bass-queens-ft-stellla-bossi-sbupuels",
-        "category": "Club Gigs - Music",
-        "city": "Jaipur",
-        "source": "skillboxes.com"
-      },
-      {
         "title": "Radiiant Outpost Festival",
         "venue": null,
         "date": "06 Feb 2027 - 07 Feb 2027",
@@ -2797,13 +2753,13 @@
         "source": "skillboxes.com"
       },
       {
-        "title": "TBM PRESENTS NEON GRAVEYARD || DELHI",
+        "title": "Darrifourcq Hermia Ceccalci Trio",
         "venue": null,
-        "date": "30 Jan 2027 - 30 Jan 2027",
-        "time": "08:00 PM",
-        "price": "INR 1199",
-        "url": "https://www.skillboxes.com/events/tbm-presents-neon-graveyard-delhi-sbrwrrnj",
-        "category": "Club Gigs - Music",
+        "date": "13 Jan 2027 - 14 Jan 2027",
+        "time": "08:30 PM",
+        "price": "Free",
+        "url": "https://www.skillboxes.com/events/darrifourcq-hermia-ceccalci-trio-sbwnaysi",
+        "category": "Music",
         "city": "Jaipur",
         "source": "skillboxes.com"
       }
@@ -2850,6 +2806,17 @@
         "price": "INR 899 - 1699",
         "url": "https://www.skillboxes.com/events/land-of-amboo-sbkagdij",
         "category": "Music Festivals",
+        "city": "Kochi",
+        "source": "skillboxes.com"
+      },
+      {
+        "title": "DnBIndia & Friends ft ANAÏS + ANTON INVICTA + VEKTAH & More at Koramangala Social [INVICTA INDIA TOUR 2027]",
+        "venue": null,
+        "date": "10 Jan 2027 - 11 Jan 2027",
+        "time": "03:00 PM",
+        "price": "INR 299 - 899",
+        "url": "https://www.skillboxes.com/events/dnbindia-friends-ft-anais-anton-invicta-vektah-more-at-koramangala-social-invicta-india-tour-2027-sbwpfvzz",
+        "category": "Club Gigs - Music",
         "city": "Kochi",
         "source": "skillboxes.com"
       },
@@ -3003,17 +2970,6 @@
         "time": "08:00 PM",
         "price": "Free",
         "url": "https://www.skillboxes.com/events/portal-2027-dj-mark-enters-the-future-at-hod-club-sbgwahys",
-        "category": "Club Gigs - Music",
-        "city": "Kochi",
-        "source": "skillboxes.com"
-      },
-      {
-        "title": "Portal 2027 | DJ Sam and DJ Sisco at HOD CLUB",
-        "venue": null,
-        "date": "01 Jan 2027 - 02 Jan 2027",
-        "time": "08:00 PM",
-        "price": "Free",
-        "url": "https://www.skillboxes.com/events/portal-2027-dj-sam-and-dj-sisco-at-hod-club-sbgtvkrb",
         "category": "Club Gigs - Music",
         "city": "Kochi",
         "source": "skillboxes.com"
